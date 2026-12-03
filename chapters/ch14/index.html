@@ -1,0 +1,416 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>The Feast · Malfoid</title>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../icon-192.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="description" content="The Feast: Malfoid, a free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy.">
+<meta property="og:title" content="The Feast · Malfoid">
+<meta property="og:description" content="A free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/chapters/ch14/">
+<meta property="og:image" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cover of Malfoid: The Girl who Yearned">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Feast · Malfoid">
+<meta name="twitter:image" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/og-banner.jpg">
+<link rel="canonical" href="https://rhedak.github.io/malfoid-the-girl-who-yearned/chapters/ch14/">
+
+<style>
+/* Layout: one narrow column of full-width panels, read top to bottom like a webtoon, with a quiet header. */
+:root {
+  --bg: #f4f1ea;
+  --fg: #1c1a17;
+  --muted: #6e675d;
+  --rule: #d8d1c4;
+  --accent: #8a2c2c;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101216;
+    --fg: #ece8df;
+    --muted: #9a958b;
+    --rule: #2a2d33;
+    --accent: #d07a6c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101216;
+  --fg: #ece8df;
+  --muted: #9a958b;
+  --rule: #2a2d33;
+  --accent: #d07a6c;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.5;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 48px;
+}
+header {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-block: 32px 24px;
+  border-bottom: 1px solid var(--rule);
+}
+.kicker {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+h1 {
+  font-size: 30px;
+  line-height: 1.15;
+  margin: 0 0 8px;
+  text-wrap: balance;
+}
+.meta {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-top: 24px;
+}
+figure {
+  margin: 0 0 16px;
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: 2px;
+}
+.page-label {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 40px 0 16px;
+}
+.end {
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+  padding-block: 40px;
+  border-top: 1px solid var(--rule);
+  margin-top: 40px;
+}
+.toc {
+  margin-top: 20px;
+}
+.toc summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: "Show ▾"; color: var(--muted); }
+.toc details[open] summary::after { content: "Hide ▴"; }
+.toc details[open] summary { border-bottom: 0; }
+.toc summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+.toc li {
+  border-bottom: 1px solid var(--rule);
+}
+.toc a {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 0;
+  color: var(--fg);
+  text-decoration: none;
+}
+.toc .n {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toc .r {
+  font-size: 14px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.toc a:hover .t {
+  text-decoration: underline;
+}
+.toc a:focus-visible,
+.page-label .top:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.page-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  scroll-margin-top: 16px;
+}
+.page-label .top {
+  color: var(--muted);
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+  .chat { display: inline-block; padding: 8px 14px; border: 1px solid var(--accent); border-radius: 999px; text-decoration: none; color: var(--accent); }
+  .chat:hover, .chat:focus-visible { background: var(--accent); color: var(--bg); }
+  .chapter-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; max-width: 720px; margin: 48px auto 0; padding: 14px 0 0; border-top: 1px solid var(--rule); font-family: "Helvetica Neue", Arial, sans-serif; font-size: 14px; letter-spacing: 0.08em; }
+  .chapter-nav a, .chapter-nav .off { flex: 1 1 0; padding: 6px 4px; text-decoration: none; }
+  .chapter-nav a { color: var(--accent); }
+  .chapter-nav a:hover { text-decoration: underline; }
+  .chapter-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .chapter-nav .off { color: var(--muted); opacity: .5; }
+  .chapter-nav .prev { text-align: left; }
+  .chapter-nav .home { text-align: center; }
+  .chapter-nav.nav-top { margin: 0 auto; padding: 14px 0 0; border-top: 0; }
+  .chapter-nav .next { text-align: right; }
+  .comments { margin: 16px auto 0; max-width: 720px; border-top: 1px solid var(--rule); padding-top: 24px; }
+  .comments h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; margin: 0 0 12px; color: var(--accent); }
+  .comments h3 { font-size: 1rem; margin: 28px 0 8px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .like-box { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .like { font: inherit; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+  .like[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+  .like:disabled { opacity: .6; cursor: wait; }
+  .like-count, .comment-meta, .comment-status, .comment-empty { color: var(--muted); font-size: .9rem; }
+  .comment-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .comment { border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; }
+  .comment-meta { margin: 0 0 4px; }
+  .comment-body { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .comments, .comments * { box-sizing: border-box; min-width: 0; }
+  .comment-form { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+  .comment-form input, .comment-form textarea { max-width: 100%; }
+  .comment-form input, .comment-form textarea { font: inherit; width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--rule); background: var(--bg); color: var(--fg); }
+  .comment-form button { justify-self: start; font: inherit; padding: 10px 18px; border-radius: 999px; border: 0; background: var(--accent); color: var(--bg); cursor: pointer; }
+  .comment-form button:disabled { opacity: .6; cursor: wait; }
+</style>
+
+<nav class="chapter-nav nav-top" aria-label="Chapter navigation" data-chapter="ch14">
+  <span class="prev off" aria-disabled="true">&lsaquo; Prev</span>
+  <a class="home" href="../../">Home</a>
+  <span class="next off" aria-disabled="true">Next &rsaquo;</span>
+</nav>
+
+<header>
+  <p class="kicker">Malfoid · Chapter 14</p>
+  <h1>The Feast</h1>
+  <p class="meta">12 pages · 57 panels</p>
+  <p class="meta release">Version 1.0 · Published <time datetime="2026-12-03">3 December 2026</time> · Updated <time datetime="2026-12-03">3 December 2026</time></p>
+  <nav class="toc" id="contents" aria-label="Contents">
+    <details>
+    <summary>Contents</summary>
+    <ol>
+      <li><a href="#page-1"><span class="n">Page 1</span><span class="t">Ron and Zabini</span><span class="r">01–05</span></a></li>
+      <li><a href="#page-2"><span class="n">Page 2</span><span class="t">A few words</span><span class="r">06–10</span></a></li>
+      <li><a href="#page-3"><span class="n">Page 3</span><span class="t">The feast</span><span class="r">11–15</span></a></li>
+      <li><a href="#page-4"><span class="n">Page 4</span><span class="t">Nearly Headless</span><span class="r">16–20</span></a></li>
+      <li><a href="#page-5"><span class="n">Page 5</span><span class="t">The House Championship</span><span class="r">21–25</span></a></li>
+      <li><a href="#page-6"><span class="n">Page 6</span><span class="t">The origami crane</span><span class="r">26–30</span></a></li>
+      <li><a href="#page-7"><span class="n">Page 7</span><span class="t">Two looks from Snape</span><span class="r">31–35</span></a></li>
+      <li><a href="#page-8"><span class="n">Page 8</span><span class="t">Start-of-term notices</span><span class="r">36–40</span></a></li>
+      <li><a href="#page-9"><span class="n">Page 9</span><span class="t">Out of bounds</span><span class="r">41–45</span></a></li>
+      <li><a href="#page-10"><span class="n">Page 10</span><span class="t">The school song</span><span class="r">46–50</span></a></li>
+      <li><a href="#page-11"><span class="n">Page 11</span><span class="t">Off you trot</span><span class="r">51–55</span></a></li>
+      <li><a href="#page-12"><span class="n">Page 12</span><span class="t">Separate ways</span><span class="r">56–57</span></a></li>
+    </ol>
+    </details>
+  </nav>
+</header>
+
+<main>
+  <p class="page-label" id="page-1"><span>Page 1 · Ron and Zabini</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/01.jpg" alt="tight close-up of an old patched pointed hat dropped right down over the eyes of a tall freckled red-haired boy sitting on a stool, only his nose, mouth and chin showing, his jaw clenched, the rip near the hat&#x27;s brim opened wide shouting, the collar of a plain dark robe at his neck"></figure>
+  <figure><img src="img/02.jpg" alt="medium shot across a long dark table: a tall freckled red-haired boy in a black robe lined with scarlet and gold collapsing into his seat on a bench with a huge exhale of relief, a small boy with messy black hair and round glasses beside him clapping hard, a tall earnest red-haired prefect leaning across the small boy to speak to the red-haired boy"></figure>
+  <figure><img src="img/03.jpg" alt="tight close-up of an old patched pointed hat dropped over the eyes of a slim self-possessed boy sitting very straight on a stool, only his nose, mouth and chin showing, the rip near the hat&#x27;s brim opened wide shouting, the collar of a plain dark robe at his neck"></figure>
+  <figure><img src="img/04.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a slim self-possessed boy in a black robe lined with emerald green and silver sitting down at the far end of a long dark table among polite applauding students; right, a close-up of a pale-haired girl with two thin braids in a black robe lined with emerald green and silver giving the smallest, coolest nod of her head, her eyes on something far down the table"></figure>
+  <figure><img src="img/05.jpg" alt="medium shot of a tall stern witch in emerald-green robes and a pointed hat rolling up a long parchment scroll with one hand and lifting an old patched pointed hat off a plain wooden stool with the other, the empty candlelit hall behind her"></figure>
+  <p class="end">End of page 1</p>
+
+  <p class="page-label" id="page-2"><span>Page 2 · A few words</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/06.jpg" alt="close-up of a small boy with messy black hair and round glasses in a black robe lined with scarlet and gold looking down at a gleaming empty golden plate in front of him with a hungry hopeful frown, his hands flat on the table either side of it"></figure>
+  <figure><img src="img/07.jpg" alt="medium shot of a tall very old wizard with a long silver beard and half-moon spectacles in sweeping robes rising to his feet behind a long dark table, his arms opened wide, beaming at the hall as if nothing could please him more"></figure>
+  <figure><img src="img/08.jpg" alt="close-up of a tall very old wizard with a long silver beard and half-moon spectacles, his mouth open in a joyful shout and one hand lifted high, twinkling blue eyes, the candlelit High Table blurred behind him"></figure>
+  <figure><img src="img/09.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a small boy with messy black hair and round glasses grinning uncertainly among a long dark table of cheering whooping students in scarlet-and-gold trimmed robes, a tall freckled red-haired boy beside him laughing; right, a long dark table of students in green-and-silver trim sitting perfectly upright with their hands in their laps, a short dark-bobbed girl clapping twice politely and a pale-haired girl with braids staring blankly ahead"></figure>
+  <figure><img src="img/10.jpg" alt="medium two-shot of a small boy with messy black hair and round glasses looking uncertain, leaning toward a tall earnest red-haired prefect who answers him airily with a raised hand and a pompous smile"></figure>
+  <p class="end">End of page 2</p>
+
+  <p class="page-label" id="page-3"><span>Page 3 · The feast</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/11.jpg" alt="medium shot of a tall earnest red-haired prefect holding out a large golden dish heaped with roast potatoes with a pompous smile, a small boy with messy black hair and round glasses beside him already reaching with both hands, the table between them crowded with golden dishes of roast beef, chicken, chops, sausages and gravy"></figure>
+  <figure><img src="img/12.jpg" alt="close-up of a small boy with messy black hair and round glasses in a black robe lined with scarlet and gold, his mouth fallen wide open in awe and delight, in the foreground the blurred edges of golden dishes piled high with roast beef and chicken and gravy"></figure>
+  <figure><img src="img/13.jpg" alt="close-up of a tall freckled red-haired boy in a black robe lined with scarlet and gold tearing meat off a chicken leg held in his bare hand with his teeth, his cheeks full, grease on his fingers, a heaped golden plate in front of him, a goblet knocked slightly sideways"></figure>
+  <figure><img src="img/14.jpg" alt="close-up of a pale-haired girl with two thin braids in a black robe lined with emerald green and silver cutting a small piece of roast chicken with a silver knife and fork, her little finger lifted, her back straight, a napkin on her lap, her eyes lowered on her plate"></figure>
+  <figure><img src="img/15.jpg" alt="high-angle close-up of a small white snake with a delicate head lifting itself from the edge of a golden plate to take a tiny morsel of chicken from the tines of a silver fork held by a girl&#x27;s slender hand, a dark table cloth around"></figure>
+  <p class="end">End of page 3</p>
+
+  <p class="page-label" id="page-4"><span>Page 4 · Nearly Headless</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/16.jpg" alt="medium shot of a short dark-bobbed girl in a black robe lined with emerald green and silver holding her knife and fork upright and looking across the hall with her nose wrinkled in disgust, a girl with long wavy chestnut hair and a lilac bow beside her calmly sipping from a goblet"></figure>
+  <figure><img src="img/17.jpg" alt="medium shot of a tall thin translucent silvery blue-grey ghost in a Tudor ruff and doublet drifting at the shoulder of a small boy with messy black hair and round glasses who is cutting into a steak, the ghost&#x27;s expression wistful and sad as he watches the food"></figure>
+  <figure><img src="img/18.jpg" alt="medium shot of a tall thin translucent silvery blue-grey ghost in a Tudor ruff standing stiffly with his nose in the air, a tall freckled red-haired boy beside him pointing up at him with excitement, a sandy-haired boy leaning in behind"></figure>
+  <figure><img src="img/19.jpg" alt="medium shot of a cheeky sandy-haired boy leaning forward with a wide open grin to ask a question, a tall thin translucent silvery blue-grey ghost in a Tudor ruff beside him looking extremely miffed"></figure>
+  <figure><img src="img/20.jpg" alt="close-up of a tall thin translucent silvery blue-grey ghost in a Tudor ruff pulling at his left ear with an irritated expression, his whole head swung off his neck and tipped onto his shoulder as if on a hinge, held there only by a thin strip of skin and ruff"></figure>
+  <p class="end">End of page 4</p>
+
+  <p class="page-label" id="page-5"><span>Page 5 · The House Championship</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/21.jpg" alt="medium shot of four first-year boys in black robes lined with scarlet and gold side by side at a table with their mouths hanging open in stunned astonishment, a small boy with round glasses, a tall freckled red-haired boy, a sandy-haired boy and a round-faced boy, a translucent ghost&#x27;s ruffed shoulder at the edge of the frame"></figure>
+  <figure><img src="img/22.jpg" alt="close-up of a tall thin translucent silvery blue-grey ghost in a Tudor ruff, his head back on his neck, pleased with himself and leaning in with a confiding frown, one hand pointing sideways across the hall"></figure>
+  <figure><img src="img/23.jpg" alt="medium shot of a tall gaunt hollow-cheeked translucent silvery blue-grey ghost with blank staring eyes and silver-stained robes floating at the head of a long dark table right beside a pale-haired girl with braids who sits stiffly with her lips pressed together and a displeased frown, neither looking at the other"></figure>
+  <figure><img src="img/24.jpg" alt="high-angle close-up of a small boy&#x27;s hand taking a slice of golden treacle tart from a table crowded with desserts: blocks of ice cream in many colours, apple pies, chocolate eclairs, jam doughnuts, trifle, strawberries, jelly and rice pudding, empty golden plates sparkling clean at the edge"></figure>
+  <figure><img src="img/25.jpg" alt="medium shot of a cheeky sandy-haired boy leaning on one elbow with a forkful of pie in his other hand and a wry grin as he talks, a tall freckled red-haired boy beside him laughing"></figure>
+  <p class="end">End of page 5</p>
+
+  <p class="page-label" id="page-6"><span>Page 6 · The origami crane</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/26.jpg" alt="medium shot of a round-faced boy with short brown hair gesturing with both hands as he tells a story with wide eyes and a nervous smile, a half-eaten meringue on his plate, a tall freckled red-haired boy and a sandy-haired boy listening wide-eyed"></figure>
+  <figure><img src="img/27.jpg" alt="close-up of a round-faced boy with short brown hair beaming with happy pride as he finishes his story, a tall freckled red-haired boy beside him doubled over with laughter"></figure>
+  <figure><img src="img/28.jpg" alt="high-angle close-up of a girl&#x27;s slender hands writing a few neat lines with a black quill on a small square of cream parchment beside a golden plate, a small white snake resting quietly at the edge of the table"></figure>
+  <figure><img src="img/29.jpg" alt="high-angle close-up of a girl&#x27;s slender hands folding a small square of cream parchment into an elegant, needlessly intricate pleated origami crane, creasing a delicate wing-fold with her thumbnail, a golden plate edge blurred beside her"></figure>
+  <figure><img src="img/30.jpg" alt="high-angle view down the length of a long dark table at night with a single small cream-parchment origami crane gliding gracefully above the golden plates between two rows of students in black robes lined with green, at the far end two broad-shouldered boys with food in their mouths glancing up at it in surprise"></figure>
+  <p class="end">End of page 6</p>
+
+  <p class="page-label" id="page-7"><span>Page 7 · Two looks from Snape</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/31.jpg" alt="close-up of a slim self-possessed boy in a black robe lined with emerald green and silver holding a small unfolded sheet of cream parchment with intricate origami crane creases in front of him and lifting one eyebrow as he reads, his eyes sliding up the table toward its head"></figure>
+  <figure><img src="img/32.jpg" alt="medium shot of a nervous man in an absurd purple turban speaking in a low jerky voice, beside him a sallow man with long greasy black hair, a hooked nose and black robes listening with cool aloofness, the two seated side by side at a long dark table with golden plates"></figure>
+  <figure><img src="img/33.jpg" alt="vertical split panel — left half close-up of a sallow man with long black hair and buttoned black frock coat at the High Table looking right with calm, subtly approving dark eyes and the smallest half-nod; right half close-up of a pale-blonde girl with two thin front braids in emerald-lined black robes looking left back at him with a composed, poised nod"></figure>
+  <figure><img src="img/34.jpg" alt="vertical split panel — left half close-up of a sallow man with long black hair and buttoned black frock coat at the High Table looking right with a piercing, cold, hostile narrowed-eyed glare; right half close-up of a messy-black-haired boy with round glasses and green eyes in scarlet-lined black robes looking left back at him in bewildered unease"></figure>
+  <figure><img src="img/35.jpg" alt="close-up of a small boy with messy black hair and round glasses clapping one hand to his forehead with a wince of sharp pain, his other hand gripping the table, a tall prefect&#x27;s concerned face blurred beside him"></figure>
+  <p class="end">End of page 7</p>
+
+  <p class="page-label" id="page-8"><span>Page 8 · Start-of-term notices</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/36.jpg" alt="medium two-shot of a small boy with messy black hair and round glasses glancing toward the high table, a tall earnest red-haired prefect beside him answering with a knowing nod, other students eating around them"></figure>
+  <figure><img src="img/37.jpg" alt="medium shot of a tall very old wizard with a long silver beard and half-moon spectacles standing behind a long dark table with his hands clasped, the hall behind and below him falling silent, candles floating above"></figure>
+  <figure><img src="img/38.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a close-up of a very old wizard with a long silver beard and half-moon spectacles, his twinkling eyes flashing sideways in warning; right, two identical red-haired teenage twin boys at a long dark table with innocent angelic faces and folded hands"></figure>
+  <figure><img src="img/39.jpg" alt="medium shot of a tall very old wizard with a long silver beard and half-moon spectacles counting off two notices on his fingers with a mild smile, the High Table candles behind him"></figure>
+  <figure><img src="img/40.jpg" alt="close medium shot of three girls in black robes lined with green side by side at a long dark table: on the left a pale-blonde girl with two thin front braids, her lips pressed into a tight line, a fork and a knife held bolt upright in her fists over an empty golden plate; in the middle a girl with long wavy chestnut hair and a lilac bow looking aside; on the right a short dark-bobbed girl turning her eyes to the blonde girl with a quiet knowing look"></figure>
+  <p class="end">End of page 8</p>
+
+  <p class="page-label" id="page-9"><span>Page 9 · Out of bounds</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/41.jpg" alt="close-up of a tall very old wizard with a long silver beard and half-moon spectacles, his usual twinkle gone, his face grave and still, looking straight ahead as he speaks, the candlelit High Table blurred behind him"></figure>
+  <figure><img src="img/42.jpg" alt="medium shot of a small boy with messy black hair and round glasses laughing out loud with a wide grin, the students around him not laughing, glancing at each other uneasily, a tall freckled red-haired boy beside him gone still"></figure>
+  <figure><img src="img/43.jpg" alt="medium two-shot of a small boy with messy black hair and round glasses muttering sideways, a tall earnest red-haired prefect beside him frowning with disapproval toward the high table"></figure>
+  <figure><img src="img/44.jpg" alt="medium shot of a tall very old wizard with a long silver beard and half-moon spectacles crying out with delight and one hand raised, his eyes shining, at the centre of the High Table"></figure>
+  <figure><img src="img/45.jpg" alt="medium shot of a row of teachers seated at a long dark table, a tiny wizard on a pile of cushions, a plump witch in a patched hat, a stern witch in emerald green and a stern witch in white, all with the same stiff painted-on smiles frozen on their faces"></figure>
+  <p class="end">End of page 9</p>
+
+  <p class="page-label" id="page-10"><span>Page 10 · The school song</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/46.jpg" alt="wide shot from the High Table of the Great Hall at night looking down over four long tables of students in black robes, a single long golden ribbon flying out from a wand at the bottom of the picture and rising high above the tables, twisting itself snakelike into letters of golden words that hang in the air among the floating candles"></figure>
+  <figure><img src="img/47.jpg" alt="medium shot of a tall freckled red-haired boy and a sandy-haired boy in black robes lined with scarlet and gold bellowing a song at the top of their voices with their heads thrown back, completely out of tune with each other and swaying, a round-faced boy beside them wincing and singing a third tune"></figure>
+  <figure><img src="img/48.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a cheerful round-faced pink-cheeked girl with blonde pigtails in black robes lined with yellow singing sweetly with her hands clasped in a jaunty folk tune; right, a dark-haired boy in black robes lined with blue and bronze singing with closed eyes and a very exact conductor&#x27;s hand, a slow different tune"></figure>
+  <figure><img src="img/49.jpg" alt="medium shot along a long dark table of well-dressed students in black robes lined with emerald green and silver sitting very straight and singing one slow stately march in perfect unison, mouths opening together, a tall prefect at the head of the table lightly beating time with one finger"></figure>
+  <figure><img src="img/50.jpg" alt="close-up of a pale-haired girl with two thin braids in a black robe lined with emerald green and silver singing correctly with her mouth neatly open while her eyes, flat and cool, are fixed with thin disapproval on the high table, a small white snake on her lap"></figure>
+  <p class="end">End of page 10</p>
+
+  <p class="page-label" id="page-11"><span>Page 11 · Off you trot</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/51.jpg" alt="medium shot of a tall composed teenage boy with a prefect badge and three older students in black robes lined with emerald green and silver sitting in a row at a long dark table, all still singing in time with their lips thin, their cold eyes fixed on the high table with disapproval"></figure>
+  <figure><img src="img/52.jpg" alt="medium shot of two identical red-haired teenage twin boys in scarlet-and-gold robes standing side by side with solemn faces singing a very slow funeral march in deep mournful voices, hands on their hearts, the rest of the hall around them already silent and staring"></figure>
+  <figure><img src="img/53.jpg" alt="medium shot of a tall very old wizard with a long silver beard and half-moon spectacles conducting with his wand and wiping a tear from his eye with the other hand, clapping loudest, beaming with emotion"></figure>
+  <figure><img src="img/54.jpg" alt="wide shot from the High Table of the Great Hall at night as the students stand up all along the four long tables, benches scraping back, prefects calling and waving their arms, the chattering crowd streaming toward the central aisle and the open doors, thousands of candles floating above"></figure>
+  <figure><img src="img/55.jpg" alt="medium shot of a tall composed teenage boy in a black school robe with a green-and-silver prefect badge standing with one arm raised to call a group, behind him three first-year girls in black robes lined with emerald green and silver gathering at the end of a long dark table, a short dark-bobbed girl, a girl with long wavy chestnut hair and a pale-haired girl with braids"></figure>
+  <p class="end">End of page 11</p>
+
+  <p class="page-label" id="page-12"><span>Page 12 · Separate ways</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/56.jpg" alt="medium shot of a tall earnest red-haired prefect in scarlet-and-gold trimmed robes walking ahead through the chattering crowd and beckoning, behind him a line of five yawning first years in black robes lined with scarlet and gold, a small boy with round glasses, a tall freckled red-haired boy, a sandy-haired boy, a round-faced boy and a girl with bushy brown hair"></figure>
+  <figure><img src="img/57.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a close-up of a pale-haired girl with two thin braids in a black robe lined with emerald green and silver walking in a line of Slytherins with chin high and a small white snake curled on her forearm; right, a close-up of a small boy with messy black hair and round glasses in a black robe with scarlet and gold, yawning and half asleep as he trudges along in a line of Gryffindors, his legs like lead"></figure>
+  <p class="end">End of page 12</p>
+</main>
+
+<nav class="chapter-nav" aria-label="Chapter navigation" data-chapter="ch14">
+  <span class="prev off" aria-disabled="true">&lsaquo; Prev</span>
+  <a class="home" href="../../">Home</a>
+  <span class="next off" aria-disabled="true">Next &rsaquo;</span>
+</nav>
+
+<section id="comments" class="comments" data-chapter="ch14" data-api="https://malfoid-comments.rhedak.workers.dev"></section>
+
+<footer class="site-footer">
+  <p><a class="chat" href="https://rhedak.github.io/anime_ai_companion/demo/?pack=draconia-uniform" target="_blank" rel="noopener">💬 Chat with her in your browser ↗</a></p>
+  <p><a href="../../">Malfoid: The Girl who Yearned</a> · <a href="https://rhedak.github.io/malfoid-gallery/">Malfoid Gallery</a> · <a href="https://rhedak.github.io/rhedak-bio/">About the author</a> · <a href="https://github.com/rhedak/malfoid-the-girl-who-yearned">Source on GitHub</a></p>
+  <p>A free, non-commercial fan comic. Harry Potter and the names and settings from J. K. Rowling's books belong to their owners; this site is not affiliated with them. Images are made with AI tools and drawn panel by panel.</p>
+</footer>
+
+<script data-goatcounter="https://rhedak.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+<script>
+// The contents list starts collapsed; "↑ Contents" (and a #contents link) opens it.
+(function () {
+  var d = document.querySelector('.toc details');
+  if (!d) return;
+  function open() { if (location.hash === '#contents') d.open = true; }
+  window.addEventListener('hashchange', open); open();
+  Array.prototype.forEach.call(document.querySelectorAll('a.top'), function (a) { a.addEventListener('click', function () { d.open = true; }); });
+})();
+</script>
+<script src="../../comments.js" defer></script>
+<script>
+// Prev and Next come from chapters/index.json, so a chapter published later turns the Next link on without republishing this page.
+(function () {
+  var navs = document.querySelectorAll('.chapter-nav');
+  if (!navs.length || !window.fetch) return;
+  fetch('../index.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+    Array.prototype.forEach.call(navs, function (nav) {
+      var i = list.findIndex(function (c) { return c.id === nav.getAttribute('data-chapter'); });
+      if (i < 0) return;
+      function link(cls, ch, text) {
+        var old = nav.querySelector('.' + cls);
+        if (!ch || !old) return;
+        var a = document.createElement('a');
+        a.className = cls;
+        a.href = '../' + encodeURIComponent(ch.id) + '/';
+        a.title = ch.title;
+        a.innerHTML = text;
+        nav.replaceChild(a, old);
+      }
+      link('prev', list[i - 1], '&lsaquo; Prev');
+      link('next', list[i + 1], 'Next &rsaquo;');
+    });
+  }).catch(function () {});
+})();
+</script>
+<script>
+// Contents links scroll smoothly to the page labels; the plain #anchor still works if this does not run.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (!a) return;
+  var el = document.getElementById(a.getAttribute('href').slice(1));
+  if (!el) return;
+  try {
+    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    e.preventDefault();
+  } catch (err) {}
+});
+</script>
