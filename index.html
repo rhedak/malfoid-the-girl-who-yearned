@@ -33,8 +33,11 @@
   .tagline { color: var(--muted); margin: 0; }
   main { max-width: 720px; margin: 0 auto; }
   .chapters { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-  .chapters a { display: block; padding: 16px 18px; background: var(--card); border-radius: 8px; color: var(--fg); text-decoration: none; border: 1px solid #2a2733; }
+  .chapters a { display: flex; align-items: center; gap: 16px; padding: 14px 18px 14px 14px; background: var(--card); border-radius: 8px; color: var(--fg); text-decoration: none; border: 1px solid #2a2733; }
   .chapters a:hover, .chapters a:focus-visible { border-color: var(--accent); }
+  .chapters .thumb { flex: none; width: 128px; height: 90px; border-radius: 5px; }
+  .chapters .text { min-width: 0; }
+  @media (max-width: 480px) { .chapters a { gap: 12px; padding: 12px; } .chapters .thumb { width: 92px; height: 65px; } }
   .chapters strong { display: block; color: var(--accent); }
   .chapters span { color: var(--muted); font-size: .95rem; }
   .chapters .release { display: block; margin-top: 4px; color: var(--muted); font-size: .8rem; }
@@ -63,7 +66,7 @@
   <p>A free, non-commercial fan comic. Harry Potter and the names and settings from J. K. Rowling's books belong to their owners; this site is not affiliated with them. Images are made with AI tools and drawn panel by panel.
 </footer>
 <script>
-  // Lists the chapters in chapters/index.json. Each entry: { "id": "ch00", "title": "...", "summary": "..." }.
+  // Lists the chapters in chapters/index.json. Each entry: { "id": "ch00", "title": "...", "summary": "...", "thumb": "chapters/ch00/thumb.jpg" }.
   fetch("chapters/index.json")
     .then(r => r.ok ? r.json() : [])
     .then(list => {
@@ -78,14 +81,28 @@
         strong.textContent = ch.id.replace(/^ch/i, "Ch") + ": " + ch.title;
         const span = document.createElement("span");
         span.textContent = ch.summary || "";
-        a.append(strong, span);
+        if (ch.thumb) {
+          // Decorative: the title next to it already names the chapter. The query picks up a replaced image.
+          const img = document.createElement("img");
+          img.className = "thumb";
+          img.src = ch.thumb + "?v=" + encodeURIComponent(ch.updated || "");
+          img.alt = "";
+          img.width = 202;
+          img.height = 142;
+          img.loading = "lazy";
+          a.append(img);
+        }
+        const text = document.createElement("div");
+        text.className = "text";
+        text.append(strong, span);
+        a.append(text);
         if (ch.version && ch.published) {
           // Release line: version, first publication and last update (ISO dates from chapters/index.json).
           const fmt = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
           const rel = document.createElement("small");
           rel.className = "release";
           rel.textContent = "Version " + ch.version + " · Published " + fmt(ch.published) + (ch.updated ? " · Updated " + fmt(ch.updated) : "");
-          a.append(rel);
+          text.append(rel);
         }
         li.append(a);
         ul.append(li);

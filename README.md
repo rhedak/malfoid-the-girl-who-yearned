@@ -14,7 +14,7 @@ This repository holds only the reader: the site, the cover and the published pan
 
 - `index.html`: the landing page and chapter list.
 - `chapters/index.json`: the chapter list the landing page reads.
-- `chapters/<id>/`: one folder per chapter, with `index.html` and `img/` for its panels.
+- `chapters/<id>/`: one folder per chapter, with `index.html`, `img/` for its panels and `thumb.jpg` for the chapter list.
 - `cover.jpg`: the title cover.
 - `.nojekyll`: tells GitHub Pages to serve the files as they are.
 

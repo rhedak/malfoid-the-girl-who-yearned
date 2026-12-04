@@ -5,7 +5,8 @@
     "summary": "Prologue. 31 October 1981.",
     "version": "2.0",
     "published": "2026-11-05",
-    "updated": "2026-11-15"
+    "updated": "2026-11-15",
+    "thumb": "chapters/ch00/thumb.jpg"
   },
   {
     "id": "ch01",
@@ -13,7 +14,8 @@
     "summary": "Malfoy Manor and Privet Drive, 1982 to 1990.",
     "version": "1.0",
     "published": "2026-11-07",
-    "updated": "2026-11-07"
+    "updated": "2026-11-07",
+    "thumb": "chapters/ch01/thumb.jpg"
   },
   {
     "id": "ch02",
@@ -21,7 +23,8 @@
     "summary": "The Hogwarts letter and Draconia's eleventh birthday, May to June 1991.",
     "version": "1.0",
     "published": "2026-11-08",
-    "updated": "2026-11-08"
+    "updated": "2026-11-08",
+    "thumb": "chapters/ch02/thumb.jpg"
   },
   {
     "id": "ch03",
@@ -29,7 +32,8 @@
     "summary": "The bloodline lesson at the Manor and Harry's first letters and the hut on the rock, July 1991.",
     "version": "1.0",
     "published": "2026-11-11",
-    "updated": "2026-11-11"
+    "updated": "2026-11-11",
+    "thumb": "chapters/ch03/thumb.jpg"
   },
   {
     "id": "ch04",
@@ -37,7 +41,8 @@
     "summary": "The Malfoys' shopping day in Diagon Alley, from Knockturn Alley to Ollivanders, and Harry's arrival at the wall, 31 July 1991.",
     "version": "1.0",
     "published": "2026-11-14",
-    "updated": "2026-11-14"
+    "updated": "2026-11-14",
+    "thumb": "chapters/ch04/thumb.jpg"
   },
   {
     "id": "ch05",
@@ -45,7 +50,8 @@
     "summary": "Harry's morning on 31 July 1991: the hut, the Leaky Cauldron, the brick wall, Gringotts and the door of Madam Malkin's, with cutaways to Draconia inside.",
     "version": "1.0",
     "published": "2026-11-15",
-    "updated": "2026-11-15"
+    "updated": "2026-11-15",
+    "thumb": "chapters/ch05/thumb.jpg"
   },
   {
     "id": "ch06",
@@ -53,7 +59,8 @@
     "summary": "Madam Malkin's robe shop, 31 July 1991: Harry and Draconia meet on two footstools, and neither of them says what they mean.",
     "version": "1.0",
     "published": "2026-11-17",
-    "updated": "2026-11-17"
+    "updated": "2026-11-17",
+    "thumb": "chapters/ch06/thumb.jpg"
   },
   {
     "id": "ch07",
@@ -61,7 +68,8 @@
     "summary": "The afternoon of 31 July 1991: Draconia comes home to the Manor while Harry shops with Hagrid for books, an owl and a wand, and each of them ends the day waiting for September.",
     "version": "1.0",
     "published": "2026-11-18",
-    "updated": "2026-11-18"
+    "updated": "2026-11-18",
+    "thumb": "chapters/ch07/thumb.jpg"
   },
   {
     "id": "ch08",
@@ -69,7 +77,8 @@
     "summary": "August 1991: Draconia's lessons and restless evenings at the Manor while Harry spends a silent month at Number Four, each waiting for the train on 1 September.",
     "version": "1.0",
     "published": "2026-11-20",
-    "updated": "2026-11-20"
+    "updated": "2026-11-20",
+    "thumb": "chapters/ch08/thumb.jpg"
   },
   {
     "id": "ch09",
@@ -77,7 +86,8 @@
     "summary": "1 September 1991: Harry is left at King's Cross with no way to platform nine and three-quarters, while Draconia arrives on the platform with her parents, and the two end the morning on the same train.",
     "version": "1.0",
     "published": "2026-11-22",
-    "updated": "2026-11-22"
+    "updated": "2026-11-22",
+    "thumb": "chapters/ch09/thumb.jpg"
   },
   {
     "id": "ch10",
@@ -85,7 +95,8 @@
     "summary": "1 September 1991: on the Hogwarts Express Draconia and her friends settle in with Pearl while Harry meets Ron, the sweets trolley and Hermione, and the two compartments head for each other.",
     "version": "1.0",
     "published": "2026-11-24",
-    "updated": "2026-11-24"
+    "updated": "2026-11-24",
+    "thumb": "chapters/ch10/thumb.jpg"
   },
   {
     "id": "ch11",
@@ -93,7 +104,8 @@
     "summary": "1 September 1991: on the Hogwarts Express Draconia and her group walk in on Harry and Ron, a quarrel ends with Scabbers biting Goyle, and both compartments head for Hogwarts.",
     "version": "1.0",
     "published": "2026-11-25",
-    "updated": "2026-11-25"
+    "updated": "2026-11-25",
+    "thumb": "chapters/ch11/thumb.jpg"
   },
   {
     "id": "ch12",
@@ -101,7 +113,8 @@
     "summary": "1 September 1991: the first years leave the train at Hogsmeade, cross the black lake in boats under Hagrid's lamp and wait in a small chamber for the Sorting. There Draconia asks for Goyle's bitten hand to be seen to.",
     "version": "1.0",
     "published": "2026-11-28",
-    "updated": "2026-11-28"
+    "updated": "2026-11-28",
+    "thumb": "chapters/ch12/thumb.jpg"
   },
   {
     "id": "ch13",
@@ -109,7 +122,8 @@
     "summary": "1 September 1991: the first years are led into the Great Hall and sorted under the Hat. Draconia is Sorted into Slytherin at once and given the seat of honour beside the Bloody Baron, then watches Harry argue with the Hat until it shouts Gryffindor.",
     "version": "1.0",
     "published": "2026-11-30",
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "thumb": "chapters/ch13/thumb.jpg"
   },
   {
     "id": "ch14",
@@ -117,7 +131,8 @@
     "summary": "1 September 1991: the start-of-term feast in the Great Hall. Harry eats with the Gryffindors and meets Nearly Headless Nick, Draconia sends a folded note down the Slytherin table, Snape looks at each of them very differently, and after the school song the first years leave for their houses.",
     "version": "1.0",
     "published": "2026-12-03",
-    "updated": "2026-12-03"
+    "updated": "2026-12-03",
+    "thumb": "chapters/ch14/thumb.jpg"
   },
   {
     "id": "ch15",
@@ -125,6 +140,7 @@
     "summary": "1 September 1991, after the feast: Percy leads the Gryffindor first years up to their tower past Peeves, the Slytherins go down to their common room under the lake, Draconia takes the finest bed and writes to her father, and Harry has a strange dream.",
     "version": "1.0",
     "published": "2026-12-04",
-    "updated": "2026-12-04"
+    "updated": "2026-12-04",
+    "thumb": "chapters/ch15/thumb.jpg"
   }
 ]
