@@ -151,5 +151,14 @@
     "published": "2026-12-05",
     "updated": "2026-12-05",
     "thumb": "chapters/ch16/thumb.jpg"
+  },
+  {
+    "id": "ch17",
+    "title": "Potions and Brooms",
+    "summary": "Tuesday 3 to Friday 6 September 1991: a week of first lessons, then double Potions, where Snape turns the questions on Harry and Draconia answers them, and the first Friday afternoon, when Flint takes her flying while Harry and Ron go to tea with Hagrid.",
+    "version": "1.0",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "thumb": "chapters/ch17/thumb.jpg"
   }
 ]

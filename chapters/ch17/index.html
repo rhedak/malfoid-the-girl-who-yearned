@@ -1,0 +1,434 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Potions and Brooms · Malfoid</title>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../icon-192.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="description" content="Potions and Brooms: Malfoid, a free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy.">
+<meta property="og:title" content="Potions and Brooms · Malfoid">
+<meta property="og:description" content="A free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/chapters/ch17/">
+<meta property="og:image" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cover of Malfoid: The Girl who Yearned">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Potions and Brooms · Malfoid">
+<meta name="twitter:image" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/og-banner.jpg">
+<link rel="canonical" href="https://rhedak.github.io/malfoid-the-girl-who-yearned/chapters/ch17/">
+
+<style>
+/* Layout: one narrow column of full-width panels, read top to bottom like a webtoon, with a quiet header. */
+:root {
+  --bg: #f4f1ea;
+  --fg: #1c1a17;
+  --muted: #6e675d;
+  --rule: #d8d1c4;
+  --accent: #8a2c2c;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101216;
+    --fg: #ece8df;
+    --muted: #9a958b;
+    --rule: #2a2d33;
+    --accent: #d07a6c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101216;
+  --fg: #ece8df;
+  --muted: #9a958b;
+  --rule: #2a2d33;
+  --accent: #d07a6c;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.5;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 48px;
+}
+header {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-block: 32px 24px;
+  border-bottom: 1px solid var(--rule);
+}
+.kicker {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+h1 {
+  font-size: 30px;
+  line-height: 1.15;
+  margin: 0 0 8px;
+  text-wrap: balance;
+}
+.meta {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-top: 24px;
+}
+figure {
+  margin: 0 0 16px;
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: 2px;
+}
+.page-label {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 40px 0 16px;
+}
+.end {
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+  padding-block: 40px;
+  border-top: 1px solid var(--rule);
+  margin-top: 40px;
+}
+.toc {
+  margin-top: 20px;
+}
+.toc summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: "Show ▾"; color: var(--muted); }
+.toc details[open] summary::after { content: "Hide ▴"; }
+.toc details[open] summary { border-bottom: 0; }
+.toc summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+.toc li {
+  border-bottom: 1px solid var(--rule);
+}
+.toc a {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 0;
+  color: var(--fg);
+  text-decoration: none;
+}
+.toc .n {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toc .r {
+  font-size: 14px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.toc a:hover .t {
+  text-decoration: underline;
+}
+.toc a:focus-visible,
+.page-label .top:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.page-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  scroll-margin-top: 16px;
+}
+.page-label .top {
+  color: var(--muted);
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+  .chat { display: inline-block; padding: 8px 14px; border: 1px solid var(--accent); border-radius: 999px; text-decoration: none; color: var(--accent); }
+  .chat:hover, .chat:focus-visible { background: var(--accent); color: var(--bg); }
+  .chapter-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; max-width: 720px; margin: 48px auto 0; padding: 14px 0 0; border-top: 1px solid var(--rule); font-family: "Helvetica Neue", Arial, sans-serif; font-size: 14px; letter-spacing: 0.08em; }
+  .chapter-nav a, .chapter-nav .off { flex: 1 1 0; padding: 6px 4px; text-decoration: none; }
+  .chapter-nav a { color: var(--accent); }
+  .chapter-nav a:hover { text-decoration: underline; }
+  .chapter-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .chapter-nav .off { color: var(--muted); opacity: .5; }
+  .chapter-nav .prev { text-align: left; }
+  .chapter-nav .home { text-align: center; }
+  .chapter-nav.nav-top { margin: 0 auto; padding: 14px 0 0; border-top: 0; }
+  .chapter-nav .next { text-align: right; }
+  .comments { margin: 16px auto 0; max-width: 720px; border-top: 1px solid var(--rule); padding-top: 24px; }
+  .comments h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; margin: 0 0 12px; color: var(--accent); }
+  .comments h3 { font-size: 1rem; margin: 28px 0 8px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .like-box { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .like { font: inherit; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+  .like[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+  .like:disabled { opacity: .6; cursor: wait; }
+  .like-count, .comment-meta, .comment-status, .comment-empty { color: var(--muted); font-size: .9rem; }
+  .comment-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .comment { border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; }
+  .comment-meta { margin: 0 0 4px; }
+  .comment-body { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .comments, .comments * { box-sizing: border-box; min-width: 0; }
+  .comment-form { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+  .comment-form input, .comment-form textarea { max-width: 100%; }
+  .comment-form input, .comment-form textarea { font: inherit; width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--rule); background: var(--bg); color: var(--fg); }
+  .comment-form button { justify-self: start; font: inherit; padding: 10px 18px; border-radius: 999px; border: 0; background: var(--accent); color: var(--bg); cursor: pointer; }
+  .comment-form button:disabled { opacity: .6; cursor: wait; }
+</style>
+
+<nav class="chapter-nav nav-top" aria-label="Chapter navigation" data-chapter="ch17">
+  <span class="prev off" aria-disabled="true">&lsaquo; Prev</span>
+  <a class="home" href="../../">Home</a>
+  <span class="next off" aria-disabled="true">Next &rsaquo;</span>
+</nav>
+
+<header>
+  <p class="kicker">Malfoid · Chapter 17</p>
+  <h1>Potions and Brooms</h1>
+  <p class="meta">12 pages · 74 panels</p>
+  <p class="meta release">Version 1.0 · Published <time datetime="2026-12-07">7 December 2026</time> · Updated <time datetime="2026-12-07">7 December 2026</time></p>
+  <nav class="toc" id="contents" aria-label="Contents">
+    <details>
+    <summary>Contents</summary>
+    <ol>
+      <li><a href="#page-1"><span class="n">Page 1</span><span class="t">Tuesday to Thursday</span><span class="r">01–05</span></a></li>
+      <li><a href="#page-2"><span class="n">Page 2</span><span class="t">Friday breakfast</span><span class="r">06–10</span></a></li>
+      <li><a href="#page-3"><span class="n">Page 3</span><span class="t">Down to the dungeon</span><span class="r">11–18</span></a></li>
+      <li><a href="#page-4"><span class="n">Page 4</span><span class="t">Our new celebrity</span><span class="r">19–26</span></a></li>
+      <li><a href="#page-5"><span class="n">Page 5</span><span class="t">The three questions</span><span class="r">27–34</span></a></li>
+      <li><a href="#page-6"><span class="n">Page 6</span><span class="t">The boil cure</span><span class="r">35–45</span></a></li>
+      <li><a href="#page-7"><span class="n">Page 7</span><span class="t">Flying clothes</span><span class="r">46–49</span></a></li>
+      <li><a href="#page-8"><span class="n">Page 8</span><span class="t">The practice broom</span><span class="r">50–55</span></a></li>
+      <li><a href="#page-9"><span class="n">Page 9</span><span class="t">Kick off</span><span class="r">56–59</span></a></li>
+      <li><a href="#page-10"><span class="n">Page 10</span><span class="t">Tea with the savage</span><span class="r">60–63</span></a></li>
+      <li><a href="#page-11"><span class="n">Page 11</span><span class="t">Rock cakes</span><span class="r">64–73</span></a></li>
+      <li><a href="#page-12"><span class="n">Page 12</span><span class="t">Awake</span><span class="r">74–74</span></a></li>
+    </ol>
+    </details>
+  </nav>
+</header>
+
+<main>
+  <p class="page-label" id="page-1"><span>Page 1 · Tuesday to Thursday</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/01.jpg" alt="wide view from behind the pupils of a classroom hung with garlic, a thin nervous young man in a large purple turban standing in front of the teacher&#x27;s desk with his hands clasped, eight pupils in a row on two benches seen from the back, four in green-trimmed robes on the left and four in red-trimmed robes on the right"></figure>
+  <figure><img src="img/02.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a sandy-haired boy leaning forward eagerly on a desk with his hand raised; right, a thin young man in a large purple turban going pink and looking away toward a window"></figure>
+  <figure><img src="img/03.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a pearly translucent old ghost in scholar&#x27;s robes droning from a large open book in front of a blackboard; right, a close-up of a small boy with messy black hair and round glasses at his desk, nearly asleep, his chin sliding off his hand"></figure>
+  <figure><img src="img/04.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a close-up of a pale-haired girl with a thin braid down each side writing neatly with a quill in her right hand; right, a close-up of a girl with very bushy brown hair writing fast with a quill in her right hand"></figure>
+  <figure><img src="img/05.jpg" alt="wide view of a tower top under the stars, five pupils in a row in side view among brass telescopes, all gazing up; from the left a pale-haired girl with her hand on a telescope, a dark-haired girl with a bob pointing at the sky, a girl with very bushy brown hair, a tall red-haired boy and a small boy with messy black hair and round glasses"></figure>
+  <p class="end">End of page 1</p>
+
+  <p class="page-label" id="page-2"><span>Page 2 · Friday breakfast</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/06.jpg" alt="medium two-shot of a small boy with messy black hair and round glasses spooning sugar over a bowl of porridge beside a tall freckled red-haired boy at a long breakfast table"></figure>
+  <figure><img src="img/07.jpg" alt="close two-shot of a tall freckled red-haired boy leaning in to speak behind his hand and a small boy with messy black hair and round glasses listening, at a breakfast table"></figure>
+  <figure><img src="img/08.jpg" alt="medium shot of a snowy white owl landing on a breakfast table between a marmalade pot and a sugar bowl, a scrap of paper in her beak, a small boy with messy black hair and round glasses turning to her"></figure>
+  <figure><img src="img/09.jpg" alt="high close-up of a small boy&#x27;s two hands holding a torn scrap of rough paper with an untidy scrawl over a golden plate"></figure>
+  <figure><img src="img/10.jpg" alt="medium shot of a small boy with messy black hair and round glasses scribbling on the back of a note with a quill in his right hand, the white owl waiting by his plate"></figure>
+  <p class="end">End of page 2</p>
+
+  <p class="page-label" id="page-3"><span>Page 3 · Down to the dungeon</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/11.jpg" alt="wide view of a cold dungeon classroom from the back, pupils taking their places at work tables with cauldrons, the walls lined with jars, the potions master standing in front of the teacher&#x27;s desk at the far end facing the class"></figure>
+  <figure><img src="img/12.jpg" alt="close-up of a round-faced boy staring uneasily at a pickled creature floating in a large glass jar on a shelf"></figure>
+  <figure><img src="img/13.jpg" alt="medium shot of a tall thin man with shoulder-length black hair and black robes standing at the front of a dungeon reading from a roll of parchment, lifting his eyes from it"></figure>
+  <figure><img src="img/14.jpg" alt="medium shot of a pale-haired girl with a thin braid down each side hiding a laugh behind her right hand, two big heavy boys behind her sniggering behind theirs"></figure>
+  <figure><img src="img/15.jpg" alt="close shot of a small boy with messy black hair and round glasses sitting very still and looking straight ahead, a tall freckled red-haired boy beside him glancing at him"></figure>
+  <figure><img src="img/16.jpg" alt="low angle medium shot of a tall thin man with shoulder-length black hair speaking softly, hands still at his sides, his black robes filling the frame"></figure>
+  <figure><img src="img/17.jpg" alt="close-up of a pewter cauldron softly simmering on a dark work table, shimmering fumes curling up from it, pupils&#x27; faces dim behind"></figure>
+  <figure><img src="img/18.jpg" alt="close shot of a girl with very bushy brown hair sitting right on the edge of her bench, leaning forward with bright eager eyes"></figure>
+  <p class="end">End of page 3</p>
+
+  <p class="page-label" id="page-4"><span>Page 4 · Our new celebrity</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/19.jpg" alt="medium shot of a tall thin man with shoulder-length black hair turning sharply and looking down across the desks"></figure>
+  <figure><img src="img/20.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a close-up of a tall man&#x27;s face with black eyes and a thin mouth; right, a small boy with messy black hair and round glasses glancing sideways at a tall freckled red-haired boy who looks just as lost"></figure>
+  <figure><img src="img/21.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a small boy with messy black hair and round glasses answering quietly with his palms turned up; right, a girl with very bushy brown hair with her hand shot straight up"></figure>
+  <figure><img src="img/22.jpg" alt="close-up of a tall man with shoulder-length black hair, his lip curled in a sneer"></figure>
+  <figure><img src="img/23.jpg" alt="medium shot of a pale-haired girl with a thin braid down each side shaking with silent laughter, turning on her bench to look behind her, two big heavy boys shaking with her"></figure>
+  <figure><img src="img/24.jpg" alt="medium shot of a tall thin man in black robes standing over a small boy with messy black hair and round glasses who looks straight up into his eyes"></figure>
+  <figure><img src="img/25.jpg" alt="low angle shot of a girl with very bushy brown hair standing up from her bench, her hand stretching high toward the dark vaulted ceiling"></figure>
+  <figure><img src="img/26.jpg" alt="close shot of a small boy with messy black hair and round glasses speaking quietly, a red-haired boy beside him winking"></figure>
+  <p class="end">End of page 4</p>
+
+  <p class="page-label" id="page-5"><span>Page 5 · The three questions</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/27.jpg" alt="medium shot of a tall man in black robes pointing downward with one long finger without looking, a girl with very bushy brown hair sinking back onto her bench"></figure>
+  <figure><img src="img/28.jpg" alt="close-up of a tall man with shoulder-length black hair turning his head slowly to one side, one eyebrow slightly raised"></figure>
+  <figure><img src="img/29.jpg" alt="medium shot of a pale-haired girl with a thin braid down each side rising from her bench, back very straight, chin lifted, hands folded in front of her"></figure>
+  <figure><img src="img/30.jpg" alt="close-up of a pale-haired girl with a thin braid down each side reciting calmly, eyes half lowered, entirely sure"></figure>
+  <figure><img src="img/31.jpg" alt="medium shot of a pale-haired girl with a thin braid down each side standing and turning her eyes sideways across the aisle with a small satisfied look"></figure>
+  <figure><img src="img/32.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a close-up of a girl with very bushy brown hair looking down at her hand lying in her lap, lips pressed together; right, a close-up of a small boy with messy black hair and round glasses staring sideways, jaw set"></figure>
+  <figure><img src="img/33.jpg" alt="high shot over rows of pupils snatching up quills and parchment at their work tables, a tall man in black robes standing motionless at the front"></figure>
+  <figure><img src="img/34.jpg" alt="close-up of a tall man with shoulder-length black hair speaking without raising his voice, looking down"></figure>
+  <p class="end">End of page 5</p>
+
+  <p class="page-label" id="page-6"><span>Page 6 · The boil cure</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/35.jpg" alt="high-angle close-up of a girl&#x27;s two small hands weighing dried nettles on brass scales beside a pewter cauldron, another girl&#x27;s hands crushing snake fangs in a mortar"></figure>
+  <figure><img src="img/36.jpg" alt="medium shot of a tall man in a plain long buttoned black robe bending to look into the cauldron of two worried boys, one with messy black hair and round glasses, one tall and red-haired"></figure>
+  <figure><img src="img/37.jpg" alt="medium shot of a pale-haired girl with a thin braid down each side stirring a pewter cauldron with great care, a ladle in her right hand, steam rising"></figure>
+  <figure><img src="img/38.jpg" alt="medium shot of a tall man in black robes holding out one open hand toward a pale-haired girl&#x27;s cauldron while pupils turn on their benches to look, the girl standing very straight"></figure>
+  <figure><img src="img/39.jpg" alt="close shot of a round-faced boy dropping a handful of porcupine quills into a cauldron that still sits over its flame, a sandy-haired boy beside him not looking"></figure>
+  <figure><img src="img/40.jpg" alt="wide view of a dungeon classroom filling with clouds of acid green smoke from a pewter cauldron collapsing into a twisted blob, liquid spreading over the stone floor"></figure>
+  <figure><img src="img/41.jpg" alt="low shot of two girls standing up on their wooden stools holding their robes clear of a green puddle spreading across the stone floor, one pale-haired with thin braids, one with a short dark bob"></figure>
+  <figure><img src="img/42.jpg" alt="medium shot of a tall man in black robes clearing a spilled potion with a sweep of the black wand in his right hand while a drenched round-faced boy covered in angry boils moans beside him"></figure>
+  <figure><img src="img/43.jpg" alt="medium shot of a sandy-haired boy leading a whimpering round-faced boy by the arm toward the dungeon door, a tall man&#x27;s black sleeve at the edge of the picture pointing the way"></figure>
+  <figure><img src="img/44.jpg" alt="low angle medium shot of a tall man in black robes rounding on a small boy with messy black hair and round glasses"></figure>
+  <figure><img src="img/45.jpg" alt="close two-shot behind a cauldron of a tall freckled red-haired boy muttering sideways to a small boy with messy black hair and round glasses whose mouth is open to argue"></figure>
+  <p class="end">End of page 6</p>
+
+  <p class="page-label" id="page-7"><span>Page 7 · Flying clothes</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/46.jpg" alt="medium shot of a pale-haired girl in dark green flying robes standing by her bed drawing a fingerless leather glove tight on her left hand"></figure>
+  <figure><img src="img/47.jpg" alt="close-up from behind of two neat small hands tying back long platinum-blonde hair, the two thin front braids left hanging"></figure>
+  <figure><img src="img/48.jpg" alt="medium shot of a girl with a short dark bob lounging sideways in a high-backed chair, wrinkling her pug-like nose at a pale-haired girl in flying robes who walks past without stopping"></figure>
+  <figure><img src="img/49.jpg" alt="medium shot of a pale-haired girl in flying robes climbing a stone passage toward the viewer with her eyes ahead, two big heavy boys falling into step behind her"></figure>
+  <p class="end">End of page 7</p>
+
+  <p class="page-label" id="page-8"><span>Page 8 · The practice broom</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/50.jpg" alt="wide view of the Quidditch pitch with golden hoops at the far end, a big broad-shouldered older boy waiting by a wooden broom shed with a broom over his shoulder, a few players in green circling high up, a pale-haired girl walking across the grass followed by two big boys"></figure>
+  <figure><img src="img/51.jpg" alt="medium two-shot of a big broad-shouldered older boy grinning down at a pale-haired girl in flying robes who is a head and a half shorter, a wooden broom shed behind them"></figure>
+  <figure><img src="img/52.jpg" alt="close-up of a girl&#x27;s right hand in a fingerless glove closing round the scratched handle of an old broom in a rack of ragged school brooms"></figure>
+  <figure><img src="img/53.jpg" alt="medium shot of a wiry sandy-haired boy wiping down the long dark polished handle of a fine broom without looking up, a pale-haired girl in the foreground holding a ragged old broom and looking at his"></figure>
+  <figure><img src="img/54.jpg" alt="medium shot of a big older boy nodding over his shoulder toward a wiry sandy-haired boy, speaking to a pale-haired girl holding a ragged old broom"></figure>
+  <figure><img src="img/55.jpg" alt="close-up of a pale-haired girl in flying robes, her eyes resting a moment off to one side, then her chin coming down, a ragged broom handle by her shoulder"></figure>
+  <p class="end">End of page 8</p>
+
+  <p class="page-label" id="page-9"><span>Page 9 · Kick off</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/56.jpg" alt="low shot from the grass of a pale-haired girl&#x27;s boots just leaving the ground astride an old broom, two big boys standing silent at the edge of the field behind"></figure>
+  <figure><img src="img/57.jpg" alt="close shot of a girl&#x27;s gloved hands and knees on an old broom handle as the broom slews to the left, her hands already easing it straight"></figure>
+  <figure><img src="img/58.jpg" alt="wide view of a pale-haired girl on an old broom sweeping high past the tall golden hoops, her hair and green robes streaming behind her"></figure>
+  <figure><img src="img/59.jpg" alt="close-up of a pale-haired girl&#x27;s face in rushing wind, eyes bright and wide open, smiling openly with all her face"></figure>
+  <p class="end">End of page 9</p>
+
+  <p class="page-label" id="page-10"><span>Page 10 · Tea with the savage</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/60.jpg" alt="view from high in the air over a girl&#x27;s shoulder: far below, a path across green grounds to a small wooden house at the forest edge, two tiny figures walking toward it, one black-haired, one red-haired"></figure>
+  <figure><img src="img/61.jpg" alt="close-up of a pale-haired girl&#x27;s face in the wind, the smile gone, brows drawn down, eyes fixed on something far below"></figure>
+  <figure><img src="img/62.jpg" alt="dynamic shot of a pale-haired girl lying flat along an old broom in a steep dive, teeth set, robes snapping behind her"></figure>
+  <figure><img src="img/63.jpg" alt="medium shot of a big broad-shouldered older boy on the grass, his grin gone, turning his whole head to follow something that has just flashed past, a wiry sandy-haired boy beside him staring too"></figure>
+  <p class="end">End of page 10</p>
+
+  <p class="page-label" id="page-11"><span>Page 11 · Rock cakes</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/64.jpg" alt="wide view of two boys, one small with messy black hair and round glasses, one tall and red-haired, standing at the door of a small wooden house at the forest edge, one of them knocking"></figure>
+  <figure><img src="img/65.jpg" alt="medium shot of an enormous black boarhound reared up with both paws on a tall red-haired boy&#x27;s shoulders, licking his ear, the boy leaning back and screwing up his face"></figure>
+  <figure><img src="img/66.jpg" alt="medium shot of a huge bearded man in a shirt and leather waistcoat pouring boiling water into a large teapot at a wooden table, a plate of lumpy cakes beside it"></figure>
+  <figure><img src="img/67.jpg" alt="medium shot of a small boy with messy black hair and round glasses at a table biting hard on a lumpy raisin cake with a polite strained face, a huge dog&#x27;s head resting on his knee"></figure>
+  <figure><img src="img/68.jpg" alt="medium two-shot across a wooden table of a small boy with messy black hair and round glasses speaking earnestly and a huge bearded man waving the idea away with a big hand"></figure>
+  <figure><img src="img/69.jpg" alt="close-up of a huge bearded face whose small black eyes slide away to one side"></figure>
+  <figure><img src="img/70.jpg" alt="high close-up of a small boy&#x27;s hand drawing a folded newspaper cutting out from under a stoneware mug standing on a wooden table"></figure>
+  <figure><img src="img/71.jpg" alt="medium shot of a small boy with messy black hair and round glasses holding up a newspaper cutting, eyes wide"></figure>
+  <figure><img src="img/72.jpg" alt="medium shot of a huge bearded man holding out a plate of lumpy cakes with his eyes turned elsewhere, grunting"></figure>
+  <figure><img src="img/73.jpg" alt="medium shot of two boys walking away from a small wooden house in long evening light toward the viewer, their robe pockets bulging, the small black-haired one deep in thought"></figure>
+  <p class="end">End of page 11</p>
+
+  <p class="page-label" id="page-12"><span>Page 12 · Awake</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/74.jpg" alt="split panel, a straight vertical split with a thin gutter: left, a pale-haired girl in a white nightdress at a writing desk under a lamp, slowly opening and closing her stiff right hand and looking at it, a small white snake coiled by the lamp; right, a small boy with messy black hair lying awake in bed in pyjamas, staring upward"></figure>
+  <p class="end">End of page 12</p>
+</main>
+
+<nav class="chapter-nav" aria-label="Chapter navigation" data-chapter="ch17">
+  <span class="prev off" aria-disabled="true">&lsaquo; Prev</span>
+  <a class="home" href="../../">Home</a>
+  <span class="next off" aria-disabled="true">Next &rsaquo;</span>
+</nav>
+
+<section id="comments" class="comments" data-chapter="ch17" data-api="https://malfoid-comments.rhedak.workers.dev"></section>
+
+<footer class="site-footer">
+  <p><a class="chat" href="https://rhedak.github.io/anime_ai_companion/demo/?pack=draconia-uniform" target="_blank" rel="noopener">💬 Chat with her in your browser ↗</a></p>
+  <p><a href="../../">Malfoid: The Girl who Yearned</a> · <a href="https://rhedak.github.io/malfoid-gallery/">Malfoid Gallery</a> · <a href="https://rhedak.github.io/rhedak-bio/">About the author</a> · <a href="https://github.com/rhedak/malfoid-the-girl-who-yearned">Source on GitHub</a></p>
+  <p class="also-on">Also on: <a href="https://www.webtoons.com/en/canvas/malfoid-the-girl-who-yearned/list?title_no=1185712" target="_blank" rel="noopener"><img src="../../webtoon-logo.svg" alt="" width="26" height="25" style="display:inline-block;width:26px;height:25px;vertical-align:-6px;margin-right:4px">webtoons.com ↗</a></p>
+  <p>A free, non-commercial fan comic. Harry Potter and the names and settings from J. K. Rowling's books belong to their owners; this site is not affiliated with them. Images are made with AI tools and drawn panel by panel.</p>
+</footer>
+
+<script data-goatcounter="https://rhedak.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+<script>
+// The contents list starts collapsed; "↑ Contents" (and a #contents link) opens it.
+(function () {
+  var d = document.querySelector('.toc details');
+  if (!d) return;
+  function open() { if (location.hash === '#contents') d.open = true; }
+  window.addEventListener('hashchange', open); open();
+  Array.prototype.forEach.call(document.querySelectorAll('a.top'), function (a) { a.addEventListener('click', function () { d.open = true; }); });
+})();
+</script>
+<script src="../../comments.js" defer></script>
+<script>
+// Prev and Next come from chapters/index.json, so a chapter published later turns the Next link on without republishing this page.
+(function () {
+  var navs = document.querySelectorAll('.chapter-nav');
+  if (!navs.length || !window.fetch) return;
+  fetch('../index.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+    Array.prototype.forEach.call(navs, function (nav) {
+      var i = list.findIndex(function (c) { return c.id === nav.getAttribute('data-chapter'); });
+      if (i < 0) return;
+      function link(cls, ch, text) {
+        var old = nav.querySelector('.' + cls);
+        if (!ch || !old) return;
+        var a = document.createElement('a');
+        a.className = cls;
+        a.href = '../' + encodeURIComponent(ch.id) + '/';
+        a.title = ch.title;
+        a.innerHTML = text;
+        nav.replaceChild(a, old);
+      }
+      link('prev', list[i - 1], '&lsaquo; Prev');
+      link('next', list[i + 1], 'Next &rsaquo;');
+    });
+  }).catch(function () {});
+})();
+</script>
+<script>
+// Contents links scroll smoothly to the page labels; the plain #anchor still works if this does not run.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (!a) return;
+  var el = document.getElementById(a.getAttribute('href').slice(1));
+  if (!el) return;
+  try {
+    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    e.preventDefault();
+  } catch (err) {}
+});
+</script>
