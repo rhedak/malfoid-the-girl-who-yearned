@@ -170,5 +170,14 @@
     "published": "2026-12-07",
     "updated": "2026-12-07",
     "thumb": "chapters/ch17/thumb.jpg"
+  },
+  {
+    "id": "ch18",
+    "title": "The Flying Lesson",
+    "summary": "Monday 9 to Thursday 12 September 1991: the first flying lesson is posted, Draconia boasts she will show Potter how it is done, and on the Thursday she takes Neville's Remembrall, flies it up the oak and Harry follows, catches it in a dive and is led off by Professor McGonagall.",
+    "version": "1.0",
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "thumb": "chapters/ch18/thumb.jpg"
   }
 ]
