@@ -33,12 +33,19 @@
   .tagline { color: var(--muted); margin: 0; }
   main { max-width: 720px; margin: 0 auto; }
   .chapters { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-  .chapters a { display: flex; align-items: center; gap: 16px; padding: 14px 18px 14px 14px; background: var(--card); border-radius: 8px; color: var(--fg); text-decoration: none; border: 1px solid #2a2733; }
-  .chapters a:hover, .chapters a:focus-visible { border-color: var(--accent); }
+  .chapters .card { position: relative; display: flex; align-items: center; gap: 16px; padding: 14px 18px 14px 14px; background: var(--card); border-radius: 8px; color: var(--fg); border: 1px solid #2a2733; }
+  .chapters .card:hover, .chapters .card:focus-within { border-color: var(--accent); }
   .chapters .thumb { flex: none; width: 128px; height: 90px; border-radius: 5px; }
   .chapters .text { min-width: 0; }
-  @media (max-width: 480px) { .chapters a { gap: 12px; padding: 12px; } .chapters .thumb { width: 92px; height: 65px; } }
+  @media (max-width: 480px) { .chapters .card { gap: 12px; padding: 12px; } .chapters .thumb { width: 92px; height: 65px; } }
   .chapters strong { display: block; color: var(--accent); }
+  /* The title link covers the whole card, so a click anywhere opens the chapter; the buttons sit above it. */
+  .chapters .main { color: inherit; text-decoration: none; outline: none; }
+  .chapters .main::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
+  .chapters .actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .chapters .btn { display: inline-block; padding: 5px 12px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-size: .85rem; line-height: 1.4; }
+  .chapters .btn.read { background: var(--accent); color: var(--bg); }
+  .chapters .btn:hover, .chapters .btn:focus-visible { background: var(--accent); color: var(--bg); outline: none; box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent); }
   .chapters span { color: var(--muted); font-size: .95rem; }
   .chapters .release { display: block; margin-top: 4px; color: var(--muted); font-size: .8rem; }
   .empty { color: var(--muted); padding: 24px 0; text-align: center; }
@@ -66,7 +73,8 @@
   <p>A free, non-commercial fan comic. Harry Potter and the names and settings from J. K. Rowling's books belong to their owners; this site is not affiliated with them. Images are made with AI tools and drawn panel by panel.
 </footer>
 <script>
-  // Lists the chapters in chapters/index.json. Each entry: { "id": "ch00", "title": "...", "summary": "...", "thumb": "chapters/ch00/thumb.jpg" }.
+  // Lists the chapters in chapters/index.json. Each entry: { "id": "ch00", "title": "...", "summary": "...", "thumb": "chapters/ch00/thumb.jpg", "video": "https://www.youtube.com/watch?v=..." }.
+  // "video" is optional: chapters with a video edition get a "Watch the video" button next to "Read now".
   fetch("chapters/index.json")
     .then(r => r.ok ? r.json() : [])
     .then(list => {
@@ -75,10 +83,15 @@
       ul.innerHTML = "";
       list.forEach(ch => {
         const li = document.createElement("li");
-        const a = document.createElement("a");
-        a.href = "chapters/" + encodeURIComponent(ch.id) + "/";
+        const card = document.createElement("div");
+        card.className = "card";
+        const href = "chapters/" + encodeURIComponent(ch.id) + "/";
         const strong = document.createElement("strong");
-        strong.textContent = ch.id.replace(/^ch/i, "Ch") + ": " + ch.title;
+        const main = document.createElement("a");
+        main.className = "main";
+        main.href = href;
+        main.textContent = ch.id.replace(/^ch/i, "Ch") + ": " + ch.title;
+        strong.append(main);
         const span = document.createElement("span");
         span.textContent = ch.summary || "";
         if (ch.thumb) {
@@ -90,12 +103,12 @@
           img.width = 202;
           img.height = 142;
           img.loading = "lazy";
-          a.append(img);
+          card.append(img);
         }
         const text = document.createElement("div");
         text.className = "text";
         text.append(strong, span);
-        a.append(text);
+        card.append(text);
         if (ch.version && ch.published) {
           // Release line: version, first publication and last update (ISO dates from chapters/index.json).
           const fmt = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -104,7 +117,26 @@
           rel.textContent = "Version " + ch.version + " · Published " + fmt(ch.published) + (ch.updated ? " · Updated " + fmt(ch.updated) : "");
           text.append(rel);
         }
-        li.append(a);
+        const actions = document.createElement("div");
+        actions.className = "actions";
+        const read = document.createElement("a");
+        read.className = "btn read";
+        read.href = href;
+        read.textContent = "Read now";
+        read.tabIndex = -1; // same target as the title link, so keyboard users reach it once
+        actions.append(read);
+        if (ch.video) {
+          const watch = document.createElement("a");
+          watch.className = "btn video";
+          watch.href = ch.video;
+          watch.target = "_blank";
+          watch.rel = "noopener";
+          watch.textContent = "▶ Watch the video ↗";
+          watch.setAttribute("aria-label", "Watch the video of " + ch.id.replace(/^ch/i, "Ch") + ": " + ch.title + " on YouTube (opens in a new tab)");
+          actions.append(watch);
+        }
+        text.append(actions);
+        li.append(card);
         ul.append(li);
       });
     })

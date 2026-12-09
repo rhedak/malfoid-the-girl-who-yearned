@@ -6,7 +6,8 @@
     "version": "2.0",
     "published": "2026-11-05",
     "updated": "2026-11-15",
-    "thumb": "chapters/ch00/thumb.jpg"
+    "thumb": "chapters/ch00/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=z01OZLPkjuk"
   },
   {
     "id": "ch01",
@@ -15,7 +16,8 @@
     "version": "1.0",
     "published": "2026-11-07",
     "updated": "2026-11-07",
-    "thumb": "chapters/ch01/thumb.jpg"
+    "thumb": "chapters/ch01/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=Ayq7HhBk3BY"
   },
   {
     "id": "ch02",
@@ -24,7 +26,8 @@
     "version": "1.0",
     "published": "2026-11-08",
     "updated": "2026-11-08",
-    "thumb": "chapters/ch02/thumb.jpg"
+    "thumb": "chapters/ch02/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=3JbZGHTWUNc"
   },
   {
     "id": "ch03",
@@ -33,7 +36,8 @@
     "version": "1.0",
     "published": "2026-11-11",
     "updated": "2026-11-11",
-    "thumb": "chapters/ch03/thumb.jpg"
+    "thumb": "chapters/ch03/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=o8wTokmcuic"
   },
   {
     "id": "ch04",
@@ -42,7 +46,8 @@
     "version": "1.0",
     "published": "2026-11-14",
     "updated": "2026-11-14",
-    "thumb": "chapters/ch04/thumb.jpg"
+    "thumb": "chapters/ch04/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=HcHgmfXiezg"
   },
   {
     "id": "ch05",
@@ -51,7 +56,8 @@
     "version": "1.0",
     "published": "2026-11-15",
     "updated": "2026-11-15",
-    "thumb": "chapters/ch05/thumb.jpg"
+    "thumb": "chapters/ch05/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=eUU6TVFAnSM"
   },
   {
     "id": "ch06",
@@ -60,7 +66,8 @@
     "version": "1.0",
     "published": "2026-11-17",
     "updated": "2026-11-17",
-    "thumb": "chapters/ch06/thumb.jpg"
+    "thumb": "chapters/ch06/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=MLW38iTg_FE"
   },
   {
     "id": "ch07",
@@ -69,7 +76,8 @@
     "version": "1.0",
     "published": "2026-11-18",
     "updated": "2026-11-18",
-    "thumb": "chapters/ch07/thumb.jpg"
+    "thumb": "chapters/ch07/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=8rhaZo11ovY"
   },
   {
     "id": "ch08",
@@ -78,7 +86,8 @@
     "version": "1.0",
     "published": "2026-11-20",
     "updated": "2026-11-20",
-    "thumb": "chapters/ch08/thumb.jpg"
+    "thumb": "chapters/ch08/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=A32dtjNPc6U"
   },
   {
     "id": "ch09",
