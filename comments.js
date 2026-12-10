@@ -80,15 +80,27 @@
   var status = el("p", { class: "comment-status", "aria-live": "polite" }, "");
   form.append(nameIn, bodyIn, honey, send, status);
 
+  // Remember the name used for the last comment, in this browser only.
+  var NAME_KEY = "malfoid-comment-name";
+  try { nameIn.value = localStorage.getItem(NAME_KEY) || ""; } catch (e) {}
+  function rememberName(name) {
+    try {
+      if (name) localStorage.setItem(NAME_KEY, name);
+      else localStorage.removeItem(NAME_KEY);
+    } catch (e) {} // storage blocked: the field just starts empty
+  }
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     send.disabled = true;
     status.textContent = "Posting…";
+    var name = nameIn.value.trim();
     request("POST", "/api/chapters/" + chapter + "/comments", {
-      name: nameIn.value,
+      name: name,
       body: bodyIn.value,
       website: honey.value,
     }).then(function (data) {
+      rememberName(name);
       bodyIn.value = "";
       status.textContent = "Thanks. Your comment is posted.";
       if (data.comment) addComment(data.comment);
