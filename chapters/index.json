@@ -179,5 +179,14 @@
     "published": "2026-12-09",
     "updated": "2026-12-10",
     "thumb": "chapters/ch18/thumb.jpg"
+  },
+  {
+    "id": "ch19",
+    "title": "Wands Only",
+    "summary": "Thursday 12 September 1991: Gryffindor and Slytherin tell Madam Hooch two different stories, Professor McGonagall takes Harry to meet Oliver Wood, and Draconia, refusing to believe he has got off, challenges him to a wizard's duel at midnight. Daphne overhears the plan.",
+    "version": "1.0",
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "thumb": "chapters/ch19/thumb.jpg"
   }
 ]
