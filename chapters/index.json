@@ -198,5 +198,14 @@
     "updated": "2026-12-11",
     "thumb": "chapters/ch19/thumb.jpg",
     "video": "https://www.youtube.com/watch?v=s5I2NedwBD0"
+  },
+  {
+    "id": "ch20",
+    "title": "The Midnight Duel",
+    "summary": "Thursday 12 September 1991: Harry and Draconia meet in the trophy room at midnight, but someone has told Filch. Running from him, five first-years get through a locked door and into the forbidden corridor.",
+    "version": "1.0",
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "thumb": "chapters/ch20/thumb.jpg"
   }
 ]
