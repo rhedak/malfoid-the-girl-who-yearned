@@ -106,7 +106,8 @@
     "version": "1.0",
     "published": "2026-11-24",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch10/thumb.jpg"
+    "thumb": "chapters/ch10/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=HbV6KOK70e4"
   },
   {
     "id": "ch11",
@@ -115,7 +116,8 @@
     "version": "1.0",
     "published": "2026-11-25",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch11/thumb.jpg"
+    "thumb": "chapters/ch11/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=7djZtQ5aZcI"
   },
   {
     "id": "ch12",
@@ -124,7 +126,8 @@
     "version": "1.0",
     "published": "2026-11-28",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch12/thumb.jpg"
+    "thumb": "chapters/ch12/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=e2nAyqoA-xM"
   },
   {
     "id": "ch13",
@@ -133,7 +136,8 @@
     "version": "1.0",
     "published": "2026-11-30",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch13/thumb.jpg"
+    "thumb": "chapters/ch13/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=W-xfo1TOJJg"
   },
   {
     "id": "ch14",
@@ -142,7 +146,8 @@
     "version": "1.0",
     "published": "2026-12-03",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch14/thumb.jpg"
+    "thumb": "chapters/ch14/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=pmOssailD3c"
   },
   {
     "id": "ch15",
@@ -151,7 +156,8 @@
     "version": "1.0",
     "published": "2026-12-04",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch15/thumb.jpg"
+    "thumb": "chapters/ch15/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=gg1rTjV8vCQ"
   },
   {
     "id": "ch16",
@@ -160,7 +166,8 @@
     "version": "1.0",
     "published": "2026-12-05",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch16/thumb.jpg"
+    "thumb": "chapters/ch16/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=9lhctgkE-D0"
   },
   {
     "id": "ch17",
@@ -169,7 +176,8 @@
     "version": "1.0",
     "published": "2026-12-07",
     "updated": "2026-12-07",
-    "thumb": "chapters/ch17/thumb.jpg"
+    "thumb": "chapters/ch17/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=HS0iagN8F14"
   },
   {
     "id": "ch18",
@@ -178,7 +186,8 @@
     "version": "1.0",
     "published": "2026-12-09",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch18/thumb.jpg"
+    "thumb": "chapters/ch18/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=nfmHMZIfKq0"
   },
   {
     "id": "ch19",
@@ -187,6 +196,7 @@
     "version": "1.0",
     "published": "2026-12-11",
     "updated": "2026-12-11",
-    "thumb": "chapters/ch19/thumb.jpg"
+    "thumb": "chapters/ch19/thumb.jpg",
+    "video": "https://www.youtube.com/watch?v=s5I2NedwBD0"
   }
 ]
