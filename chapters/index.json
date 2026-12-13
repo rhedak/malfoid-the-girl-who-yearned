@@ -207,5 +207,14 @@
     "published": "2026-12-12",
     "updated": "2026-12-12",
     "thumb": "chapters/ch20/thumb.jpg"
+  },
+  {
+    "id": "ch21",
+    "title": "Special Circumstances",
+    "summary": "Friday 13 September 1991: Draconia has her friends trade sweets for gossip about Harry. A week later a long parcel lands at the Gryffindor table, and the rules are bent for him.",
+    "version": "1.0",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "thumb": "chapters/ch21/thumb.jpg"
   }
 ]
