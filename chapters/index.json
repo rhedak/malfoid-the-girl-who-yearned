@@ -216,5 +216,14 @@
     "published": "2026-12-13",
     "updated": "2026-12-13",
     "thumb": "chapters/ch21/thumb.jpg"
+  },
+  {
+    "id": "ch22",
+    "title": "One Round",
+    "summary": "Lessons go on, and Draconia finds a spell that is not meant for first years. Three evenings a week she watches from a window, until she goes down to the pitch to ask Harry for one round on his broom.",
+    "version": "1.0",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "thumb": "chapters/ch22/thumb.jpg"
   }
 ]
