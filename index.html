@@ -73,8 +73,8 @@
   <p>A free, non-commercial fan comic. Harry Potter and the names and settings from J. K. Rowling's books belong to their owners; this site is not affiliated with them. Images are made with AI tools and drawn panel by panel.
 </footer>
 <script>
-  // Lists the chapters in chapters/index.json. Each entry: { "id": "ch00", "title": "...", "summary": "...", "thumb": "chapters/ch00/thumb.jpg", "video": "https://www.youtube.com/watch?v=..." }.
-  // "video" is optional: chapters with a video edition get a "Watch the video" button next to "Read now".
+  // Lists the chapters in chapters/index.json. Each entry: { "id": "ch00", "title": "...", "summary": "...", "thumb": "chapters/ch00/thumb.jpg", "comic": "https://www.youtube.com/watch?v=...", "anime": "https://www.youtube.com/watch?v=..." }.
+  // "comic" and "anime" are optional: a chapter with a comic video gets a "Comic Video" button, one with an anime edition gets an "Anime" button, both next to "Read now".
   fetch("chapters/index.json")
     .then(r => r.ok ? r.json() : [])
     .then(list => {
@@ -125,16 +125,19 @@
         read.textContent = "Read now";
         read.tabIndex = -1; // same target as the title link, so keyboard users reach it once
         actions.append(read);
-        if (ch.video) {
+        // Each edition is a YouTube video in its own tab; only chapters with an edition get its button.
+        const editions = [["comic", "Comic Video"], ["anime", "Anime"]];
+        editions.forEach(([key, label]) => {
+          if (!ch[key]) return;
           const watch = document.createElement("a");
           watch.className = "btn video";
-          watch.href = ch.video;
+          watch.href = ch[key];
           watch.target = "_blank";
           watch.rel = "noopener";
-          watch.textContent = "▶ Watch the video ↗";
-          watch.setAttribute("aria-label", "Watch the video of " + ch.id.replace(/^ch/i, "Ch") + ": " + ch.title + " on YouTube (opens in a new tab)");
+          watch.textContent = label;
+          watch.setAttribute("aria-label", label + " of " + ch.id.replace(/^ch/i, "Ch") + ": " + ch.title + " on YouTube (opens in a new tab)");
           actions.append(watch);
-        }
+        });
         text.append(actions);
         li.append(card);
         ul.append(li);
