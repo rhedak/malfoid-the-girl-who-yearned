@@ -230,5 +230,14 @@
     "updated": "2026-12-15",
     "thumb": "chapters/ch22/thumb.jpg",
     "comic": "https://www.youtube.com/watch?v=pjbNs_r-P9M"
+  },
+  {
+    "id": "ch23",
+    "title": "Halloween",
+    "summary": "A feather flies in Charms, and a girl is left crying. At the Halloween feast a troll is loose in the dungeons, two boys slip away, and Draconia, made to stay in her seat, sends word to the teachers.",
+    "version": "1.0",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "thumb": "chapters/ch23/thumb.jpg"
   }
 ]
