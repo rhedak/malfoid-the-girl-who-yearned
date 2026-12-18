@@ -240,5 +240,14 @@
     "updated": "2026-12-16",
     "thumb": "chapters/ch23/thumb.jpg",
     "comic": "https://www.youtube.com/watch?v=j1KXDY_9l3U"
+  },
+  {
+    "id": "ch24",
+    "title": "Quidditch",
+    "summary": "November. Draconia snaps at everyone who comes near her, Harry sees what a three-headed dog did to Snape's leg, and on the morning of the first Quidditch match two houses sit side by side. Then Harry's broom starts to buck.",
+    "version": "1.0",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "thumb": "chapters/ch24/thumb.jpg"
   }
 ]
