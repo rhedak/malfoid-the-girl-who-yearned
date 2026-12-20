@@ -1,0 +1,420 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Flamel · Malfoid</title>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../icon-192.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="description" content="Flamel: Malfoid, a free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy.">
+<meta property="og:title" content="Flamel · Malfoid">
+<meta property="og:description" content="A free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/chapters/ch25/">
+<meta property="og:image" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chapter 25: Flamel, from Malfoid: The Girl who Yearned">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flamel · Malfoid">
+<meta name="twitter:image" content="https://rhedak.github.io/malfoid-the-girl-who-yearned/og-banner.jpg">
+<link rel="canonical" href="https://rhedak.github.io/malfoid-the-girl-who-yearned/chapters/ch25/">
+
+<style>
+/* Layout: one narrow column of full-width panels, read top to bottom like a webtoon, with a quiet header. */
+:root {
+  --bg: #f4f1ea;
+  --fg: #1c1a17;
+  --muted: #6e675d;
+  --rule: #d8d1c4;
+  --accent: #8a2c2c;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101216;
+    --fg: #ece8df;
+    --muted: #9a958b;
+    --rule: #2a2d33;
+    --accent: #d07a6c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101216;
+  --fg: #ece8df;
+  --muted: #9a958b;
+  --rule: #2a2d33;
+  --accent: #d07a6c;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.5;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 48px;
+}
+header {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-block: 32px 24px;
+  border-bottom: 1px solid var(--rule);
+}
+.kicker {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+h1 {
+  font-size: 30px;
+  line-height: 1.15;
+  margin: 0 0 8px;
+  text-wrap: balance;
+}
+.meta {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-top: 24px;
+}
+figure {
+  margin: 0 0 16px;
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: 2px;
+}
+.page-label {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 40px 0 16px;
+}
+.end {
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+  padding-block: 40px;
+  border-top: 1px solid var(--rule);
+  margin-top: 40px;
+}
+.toc {
+  margin-top: 20px;
+}
+.toc summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: "Show ▾"; color: var(--muted); }
+.toc details[open] summary::after { content: "Hide ▴"; }
+.toc details[open] summary { border-bottom: 0; }
+.toc summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+.toc li {
+  border-bottom: 1px solid var(--rule);
+}
+.toc a {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 0;
+  color: var(--fg);
+  text-decoration: none;
+}
+.toc .n {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toc .r {
+  font-size: 14px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.toc a:hover .t {
+  text-decoration: underline;
+}
+.toc a:focus-visible,
+.page-label .top:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.page-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  scroll-margin-top: 16px;
+}
+.page-label .top {
+  color: var(--muted);
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+  .chat { display: inline-block; padding: 8px 14px; border: 1px solid var(--accent); border-radius: 999px; text-decoration: none; color: var(--accent); }
+  .chat:hover, .chat:focus-visible { background: var(--accent); color: var(--bg); }
+  .chapter-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; max-width: 720px; margin: 48px auto 0; padding: 14px 0 0; border-top: 1px solid var(--rule); font-family: "Helvetica Neue", Arial, sans-serif; font-size: 14px; letter-spacing: 0.08em; }
+  .chapter-nav a, .chapter-nav .off { flex: 1 1 0; padding: 6px 4px; text-decoration: none; }
+  .chapter-nav a { color: var(--accent); }
+  .chapter-nav a:hover { text-decoration: underline; }
+  .chapter-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .chapter-nav .off { color: var(--muted); opacity: .5; }
+  .chapter-nav .prev { text-align: left; }
+  .chapter-nav .home { text-align: center; }
+  .chapter-nav.nav-top { margin: 0 auto; padding: 14px 0 0; border-top: 0; }
+  .chapter-nav .next { text-align: right; }
+  .comments { margin: 16px auto 0; max-width: 720px; border-top: 1px solid var(--rule); padding-top: 24px; }
+  .comments h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; margin: 0 0 12px; color: var(--accent); }
+  .comments h3 { font-size: 1rem; margin: 28px 0 8px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .like-box { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .like { font: inherit; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+  .like[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+  .like:disabled { opacity: .6; cursor: wait; }
+  .like-count, .comment-meta, .comment-status, .comment-empty { color: var(--muted); font-size: .9rem; }
+  .comment-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .comment { border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; }
+  .comment-meta { margin: 0 0 4px; }
+  .comment-body { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .comments, .comments * { box-sizing: border-box; min-width: 0; }
+  .comment-form { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+  .comment-form input, .comment-form textarea { max-width: 100%; }
+  .comment-form input, .comment-form textarea { font: inherit; width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--rule); background: var(--bg); color: var(--fg); }
+  .comment-form button { justify-self: start; font: inherit; padding: 10px 18px; border-radius: 999px; border: 0; background: var(--accent); color: var(--bg); cursor: pointer; }
+  .comment-form button:disabled { opacity: .6; cursor: wait; }
+</style>
+
+<nav class="chapter-nav nav-top" aria-label="Chapter navigation" data-chapter="ch25">
+  <span class="prev off" aria-disabled="true">&lsaquo; Prev</span>
+  <a class="home" href="../../">Home</a>
+  <span class="next off" aria-disabled="true">Next &rsaquo;</span>
+</nav>
+
+<header>
+  <p class="kicker">Malfoid · Chapter 25</p>
+  <h1>Flamel</h1>
+  <p class="meta">12 pages · 60 panels</p>
+  <p class="meta release">Version 1.0 · Published <time datetime="2026-12-20">20 December 2026</time> · Updated <time datetime="2026-12-20">20 December 2026</time></p>
+  <nav class="toc" id="contents" aria-label="Contents">
+    <details>
+    <summary>Contents</summary>
+    <ol>
+      <li><a href="#page-1"><span class="n">Page 1</span><span class="t">Nobody listens</span><span class="r">01–05</span></a></li>
+      <li><a href="#page-2"><span class="n">Page 2</span><span class="t">Dark magic</span><span class="r">06–10</span></a></li>
+      <li><a href="#page-3"><span class="n">Page 3</span><span class="t">Binoculars</span><span class="r">11–15</span></a></li>
+      <li><a href="#page-4"><span class="n">Page 4</span><span class="t">Flint scores</span><span class="r">16–20</span></a></li>
+      <li><a href="#page-5"><span class="n">Page 5</span><span class="t">Blue flames</span><span class="r">21–25</span></a></li>
+      <li><a href="#page-6"><span class="n">Page 6</span><span class="t">The Snitch</span><span class="r">26–31</span></a></li>
+      <li><a href="#page-7"><span class="n">Page 7</span><span class="t">He wins</span><span class="r">32–36</span></a></li>
+      <li><a href="#page-8"><span class="n">Page 8</span><span class="t">The Owlery</span><span class="r">37–41</span></a></li>
+      <li><a href="#page-9"><span class="n">Page 9</span><span class="t">Only the nose</span><span class="r">42–46</span></a></li>
+      <li><a href="#page-10"><span class="n">Page 10</span><span class="t">The teapot</span><span class="r">47–51</span></a></li>
+      <li><a href="#page-11"><span class="n">Page 11</span><span class="t">Nicolas Flamel</span><span class="r">52–56</span></a></li>
+      <li><a href="#page-12"><span class="n">Page 12</span><span class="t">Who is Nicolas Flamel?</span><span class="r">57–60</span></a></li>
+    </ol>
+    </details>
+  </nav>
+</header>
+
+<main>
+  <p class="page-label" id="page-1"><span>Page 1 · Nobody listens</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/01.jpg" alt="medium two-shot of a dark-bobbed girl in green house colours plucking at the sleeve of the pale-haired girl beside her, urgent, while the pale-haired girl leans on the rail looking up at the sky"></figure>
+  <figure><img src="img/02.jpg" alt="close-up of the pale-haired girl&#x27;s face turned up to the sky, eyes only on one thing, brushing off the sleeve tugging at her with a sharp little shake of her head"></figure>
+  <figure><img src="img/03.jpg" alt="medium shot of a boy with long dreadlocks bellowing into a long magical megaphone in a raised box, a stern witch in a black pointed hat and square glasses frowning beside him"></figure>
+  <figure><img src="img/04.jpg" alt="dynamic shot of a small boy in scarlet Quidditch robes clinging to a broomstick that is rolling over and over, upside down, his knuckles tight on the handle"></figure>
+  <figure><img src="img/05.jpg" alt="close shot of the boy with glasses swinging off the side of his broomstick, hanging from the handle by one hand, legs dangling, mouth open in a shout"></figure>
+  <p class="end">End of page 1</p>
+
+  <p class="page-label" id="page-2"><span>Page 2 · Dark magic</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/06.jpg" alt="medium shot from the side of the pale-haired girl on her feet at the barrier rail, one hand cupped at her mouth and the other gripping the rail, mouth wide open as she shouts up at the sky"></figure>
+  <figure><img src="img/07.jpg" alt="medium-wide shot of the scarlet and gold seats, a very large bearded man, a red-haired boy, a round-faced boy and a bushy-haired girl all turning their heads sharply towards a shout from the left, their faces lifting to the sky in alarm"></figure>
+  <figure><img src="img/08.jpg" alt="close-up of the pale-haired girl standing behind the front rail and shrinking down behind it, knees bent so only her head, shoulders and one hand on the rail top show, the other hand half over her mouth, eyes darting sideways, ears pulled in, embarrassed"></figure>
+  <figure><img src="img/09.jpg" alt="medium two-shot of a sandy-haired boy leaning towards a red-haired boy to whisper, both looking up at the sky with worried faces"></figure>
+  <figure><img src="img/10.jpg" alt="medium shot of a very large bearded man in a moleskin coat holding binoculars to his eyes with shaking hands, a red-haired boy beside him staring up, a bushy-haired girl beside the red-haired boy looking up in alarm, and at the right edge a round-faced boy sobbing into his coat sleeve"></figure>
+  <p class="end">End of page 2</p>
+
+  <p class="page-label" id="page-3"><span>Page 3 · Binoculars</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/11.jpg" alt="close-up of the pale-haired girl glancing sideways towards the scarlet and gold stand, her brows pulled together, caught by what she overheard"></figure>
+  <figure><img src="img/12.jpg" alt="medium close shot of a bushy-haired girl seizing a pair of binoculars from a very large man&#x27;s hands, her eyes already scanning the crowd across the pitch and not the sky"></figure>
+  <figure><img src="img/13.jpg" alt="view through binoculars, a round dark frame, of a tall man in black robes with a stern face in a roofed stand across the pitch, his eyes fixed on the sky and his lips moving without a pause"></figure>
+  <figure><img src="img/14.jpg" alt="close-up of a bushy-haired girl lowering the binoculars, eyes wide with certainty"></figure>
+  <figure><img src="img/15.jpg" alt="medium two-shot of a red-haired boy holding the binoculars up with a gaping mouth while a bushy-haired girl is already turning away from him, face set"></figure>
+  <p class="end">End of page 3</p>
+
+  <p class="page-label" id="page-4"><span>Page 4 · Flint scores</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/16.jpg" alt="medium shot of the dark-bobbed girl glancing sideways to her right as, far behind her, a small bushy-haired girl in a scarlet-trimmed robe pushes along the back of the scarlet and gold stand"></figure>
+  <figure><img src="img/17.jpg" alt="dynamic shot of two red-haired boys in scarlet Quidditch robes flying up on their brooms towards a dangling boy, arms stretched out, as his broom jerks higher out of their reach"></figure>
+  <figure><img src="img/18.jpg" alt="high-angle shot looking down past the boots of a dangling boy at two red-haired boys on brooms circling in a wide ring far below, ready to catch him"></figure>
+  <figure><img src="img/19.jpg" alt="medium shot of a tall burly boy in green robes hurling a red ball through a golden hoop with nobody near the hoop to defend it"></figure>
+  <figure><img src="img/20.jpg" alt="close-up of a red-haired boy with binoculars at his eyes, jaw clenched, muttering"></figure>
+  <p class="end">End of page 4</p>
+
+  <p class="page-label" id="page-5"><span>Page 5 · Blue flames</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/21.jpg" alt="medium shot from the front of the teachers&#x27; box of a nervous man in a purple turban sitting in the middle row directly behind a man in black in the front row, staring up at the sky, a bushy-haired girl squeezing along the back of the box with her face set towards the man in black"></figure>
+  <figure><img src="img/22.jpg" alt="close-up of a bushy-haired girl&#x27;s shoulder hitting the back of a man in a purple turban, his head jerking forward and the turban slipping a little"></figure>
+  <figure><img src="img/23.jpg" alt="medium shot of a man in a purple turban sprawled forward over the chair in front, one hand clamped on his turban, his stare broken and his eyes darting, the bushy-haired girl arriving behind the seated man in black robes, slowing and drawing her wand, about to crouch"></figure>
+  <figure><img src="img/24.jpg" alt="medium shot of a bushy-haired girl crouching behind a man in black robes, a wand in her right hand, whispering, bright blue flames leaping from the wand tip onto the hem of his robe"></figure>
+  <figure><img src="img/25.jpg" alt="medium shot of the tall man in black robes jerking round with a yelp, his robe hem burning with small blue flames, one hand slapping at it"></figure>
+  <p class="end">End of page 5</p>
+
+  <p class="page-label" id="page-6"><span>Page 6 · The Snitch</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/26.jpg" alt="close shot of a bushy-haired girl scooping a ball of blue flame off a robe hem into a small jar held in her pocket, already scrambling back"></figure>
+  <figure><img src="img/27.jpg" alt="medium shot of the boy with glasses scrambling back up onto his broomstick, the broom flying level again under him"></figure>
+  <figure><img src="img/28.jpg" alt="close-up of the pale-haired girl standing behind the front rail, both hands loosening their grip on its top beam, a long breath out, her shoulders dropping, a look of relief she tries to hide"></figure>
+  <figure><img src="img/29.jpg" alt="close-up of the boy with glasses flying on his broomstick, seen from the side, his mouth wide open and his eyes wide with shock as a small golden winged ball is just going into his mouth, its silver wings still poking out"></figure>
+  <figure><img src="img/30.jpg" alt="dynamic shot of the boy with glasses speeding down towards the grass, one hand clapped over his mouth as if about to be sick"></figure>
+  <figure><img src="img/31.jpg" alt="split panel, a straight vertical split with a thin gutter: left, medium shot of the boy with glasses on all fours on the grass, coughing; right, close-up of his open palm with a small golden winged ball dropped into it"></figure>
+  <p class="end">End of page 6</p>
+
+  <p class="page-label" id="page-7"><span>Page 7 · He wins</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/32.jpg" alt="medium shot of the boy with glasses holding the small golden ball above his head in his right hand, grinning, shouting"></figure>
+  <figure><img src="img/33.jpg" alt="medium shot of a tall burly boy in green flying robes jabbing a finger across the grass, mouth wide open in a furious howl"></figure>
+  <figure><img src="img/34.jpg" alt="medium shot of the boy with dreadlocks beaming and waving a long magical megaphone in a raised box, shouting the result"></figure>
+  <figure><img src="img/35.jpg" alt="medium two-shot of the dark-bobbed girl and the pale-haired girl standing side by side behind the front rail of the green and silver stand, the dark-bobbed girl scowling at the pitch, the pale-haired girl beside her with her arms folded on the rail"></figure>
+  <figure><img src="img/36.jpg" alt="close-up of the pale-haired girl looking down at the pitch, the corner of her mouth fighting a smile that she flattens at once"></figure>
+  <p class="end">End of page 7</p>
+
+  <p class="page-label" id="page-8"><span>Page 8 · The Owlery</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/37.jpg" alt="medium three-shot of a pale-haired girl turning from two heavy boys in green house colours and pointing away firmly"></figure>
+  <figure><img src="img/38.jpg" alt="high angle close-up of a girl&#x27;s right hand writing with a quill on a sheet of parchment on a stone ledge, ink on the nib, straw and a feather beside the sheet"></figure>
+  <figure><img src="img/39.jpg" alt="medium shot of the pale-haired girl tying a small rolled letter to the leg of a large dark eagle owl on a perch, concentrating"></figure>
+  <figure><img src="img/40.jpg" alt="medium shot from inside of a large dark eagle owl launching through the open arched window, wings spread wide against the pale sky"></figure>
+  <figure><img src="img/41.jpg" alt="wide high-angle view from a tower window down the frosty lawn of three tiny figures walking towards a small brown plank hut with a chimney, the pale-haired girl&#x27;s shoulder and the stone arch of the window framing the left edge"></figure>
+  <p class="end">End of page 8</p>
+
+  <p class="page-label" id="page-9"><span>Page 9 · Only the nose</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/42.jpg" alt="close-up of the pale-haired girl tapping the tip of a wand against her own head, her eyes crossing to look at her nose, only the tip of her nose faded to the colour of the wall behind it"></figure>
+  <figure><img src="img/43.jpg" alt="medium shot of the pale-haired girl striding down the stone stair of the Owlery tower towards the camera, one hand trailing along the wall, her chin up, the very tip of her nose nearly invisible"></figure>
+  <figure><img src="img/44.jpg" alt="medium shot of three first years around a heavy wooden table, a boy with round glasses holding a mug, a red-haired boy leaning forward to explain and a bushy-haired girl beside him, a very large man pouring from a teapot at the end"></figure>
+  <figure><img src="img/45.jpg" alt="medium close shot of a very large bearded man with a copper kettle in one hand shaking his head, plainly not believing it"></figure>
+  <figure><img src="img/46.jpg" alt="medium close shot of the boy with round glasses setting down his mug and deciding to tell the truth, serious"></figure>
+  <p class="end">End of page 9</p>
+
+  <p class="page-label" id="page-10"><span>Page 10 · The teapot</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/47.jpg" alt="high-angle close-up of a pair of enormous hands letting a brown teapot slip, the teapot falling towards the plank floor with tea splashing out"></figure>
+  <figure><img src="img/48.jpg" alt="close-up of a very large bearded man staring in dismay, mouth open, tea dripping from his sleeve"></figure>
+  <figure><img src="img/49.jpg" alt="medium close shot of a bushy-haired girl with one finger raised, sure of herself, speaking to a very large man across the table"></figure>
+  <figure><img src="img/50.jpg" alt="medium shot of a very large bearded man standing at the table, one huge finger jabbing at the three children, angry and flustered"></figure>
+  <figure><img src="img/51.jpg" alt="medium shot of the pale-haired girl crouched beneath a small four-pane window at the front of a brown plank hut, one ear tilted close to the sill, the very tip of her nose faded, a thread of chimney smoke above her"></figure>
+  <p class="end">End of page 10</p>
+
+  <p class="page-label" id="page-11"><span>Page 11 · Nicolas Flamel</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/52.jpg" alt="close-up of a very large bearded man mid-sentence, mouth half open as he lets the name out"></figure>
+  <figure><img src="img/53.jpg" alt="close-up of the pale-haired girl at the window with her eyes widening and her lips shaping the name"></figure>
+  <figure><img src="img/54.jpg" alt="split panel, a straight vertical split with a thin gutter: left, close-up of the boy with round glasses grinning in triumph; right, close-up of a very large bearded man furious with himself, hand over his face"></figure>
+  <figure><img src="img/55.jpg" alt="medium two-shot of the dark-bobbed girl grinning wickedly at the pale-haired girl across the common room fire, one hand cupped at her mouth in imitation of a shout"></figure>
+  <figure><img src="img/56.jpg" alt="close-up of the pale-haired girl rounding on her friend, chin up, looking flustered and defiant"></figure>
+  <p class="end">End of page 11</p>
+
+  <p class="page-label" id="page-12"><span>Page 12 · Who is Nicolas Flamel?</span><a class="top" href="#contents">↑ Contents</a></p>
+  <figure><img src="img/57.jpg" alt="close-up of the dark-bobbed girl, no longer grinning, leaning closer and lowering her voice"></figure>
+  <figure><img src="img/58.jpg" alt="close-up of the pale-haired girl turning slowly, her sharp eyes on her friend, finally listening"></figure>
+  <figure><img src="img/59.jpg" alt="close-up of the dark-bobbed girl with a small uneasy shrug, her eyes on the fire and her brows drawn together"></figure>
+  <figure><img src="img/60.jpg" alt="split panel, a straight vertical split with a thin gutter: left, the pale-haired girl curled in a high-backed armchair by a fire, thoughtful, staring at the flames; right, the boy with round glasses sitting on a red armchair rug by a roaring fire, thoughtful, staring at the flames"></figure>
+  <p class="end">End of page 12</p>
+</main>
+
+<nav class="chapter-nav" aria-label="Chapter navigation" data-chapter="ch25">
+  <span class="prev off" aria-disabled="true">&lsaquo; Prev</span>
+  <a class="home" href="../../">Home</a>
+  <span class="next off" aria-disabled="true">Next &rsaquo;</span>
+</nav>
+
+<section id="comments" class="comments" data-chapter="ch25" data-api="https://malfoid-comments.rhedak.workers.dev"></section>
+
+<footer class="site-footer">
+  <p><a class="chat" href="https://rhedak.github.io/anime_ai_companion/demo/?pack=draconia-uniform" target="_blank" rel="noopener">💬 Chat with her in your browser ↗</a></p>
+  <p><a href="../../">Malfoid: The Girl who Yearned</a> · <a href="https://rhedak.github.io/malfoid-gallery/">Malfoid Gallery</a> · <a href="https://rhedak.github.io/rhedak-bio/">About the author</a> · <a href="https://github.com/rhedak/malfoid-the-girl-who-yearned">Source on GitHub</a></p>
+  <p class="also-on">Also on: <a href="https://www.webtoons.com/en/canvas/malfoid-the-girl-who-yearned/list?title_no=1185712" target="_blank" rel="noopener"><img src="../../webtoon-logo.svg" alt="" width="26" height="25" style="display:inline-block;width:26px;height:25px;vertical-align:-6px;margin-right:4px">webtoons.com ↗</a></p>
+  <p>A free, non-commercial fan comic. Harry Potter and the names and settings from J. K. Rowling's books belong to their owners; this site is not affiliated with them. Images are made with AI tools and drawn panel by panel.</p>
+</footer>
+
+<script data-goatcounter="https://rhedak.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+<script>
+// The contents list starts collapsed; "↑ Contents" (and a #contents link) opens it.
+(function () {
+  var d = document.querySelector('.toc details');
+  if (!d) return;
+  function open() { if (location.hash === '#contents') d.open = true; }
+  window.addEventListener('hashchange', open); open();
+  Array.prototype.forEach.call(document.querySelectorAll('a.top'), function (a) { a.addEventListener('click', function () { d.open = true; }); });
+})();
+</script>
+<script src="../../comments.js" defer></script>
+<script>
+// Prev and Next come from chapters/index.json, so a chapter published later turns the Next link on without republishing this page.
+(function () {
+  var navs = document.querySelectorAll('.chapter-nav');
+  if (!navs.length || !window.fetch) return;
+  fetch('../index.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+    Array.prototype.forEach.call(navs, function (nav) {
+      var i = list.findIndex(function (c) { return c.id === nav.getAttribute('data-chapter'); });
+      if (i < 0) return;
+      function link(cls, ch, text) {
+        var old = nav.querySelector('.' + cls);
+        if (!ch || !old) return;
+        var a = document.createElement('a');
+        a.className = cls;
+        a.href = '../' + encodeURIComponent(ch.id) + '/';
+        a.title = ch.title;
+        a.innerHTML = text;
+        nav.replaceChild(a, old);
+      }
+      link('prev', list[i - 1], '&lsaquo; Prev');
+      link('next', list[i + 1], 'Next &rsaquo;');
+    });
+  }).catch(function () {});
+})();
+</script>
+<script>
+// Contents links scroll smoothly to the page labels; the plain #anchor still works if this does not run.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (!a) return;
+  var el = document.getElementById(a.getAttribute('href').slice(1));
+  if (!el) return;
+  try {
+    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    e.preventDefault();
+  } catch (err) {}
+});
+</script>
