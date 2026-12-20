@@ -249,7 +249,8 @@
     "version": "1.0",
     "published": "2026-12-18",
     "updated": "2026-12-18",
-    "thumb": "chapters/ch24/thumb.jpg"
+    "thumb": "chapters/ch24/thumb.jpg",
+    "comic": "https://www.youtube.com/watch?v=dMK78EZ5Y3Y"
   },
   {
     "id": "ch25",
@@ -258,6 +259,7 @@
     "version": "1.0",
     "published": "2026-12-20",
     "updated": "2026-12-20",
-    "thumb": "chapters/ch25/thumb.jpg"
+    "thumb": "chapters/ch25/thumb.jpg",
+    "comic": "https://www.youtube.com/watch?v=msxO3FJrgHA"
   }
 ]
