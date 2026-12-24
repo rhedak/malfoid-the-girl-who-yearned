@@ -272,5 +272,14 @@
     "updated": "2026-12-21",
     "thumb": "chapters/ch26/thumb.jpg",
     "comic": "https://www.youtube.com/watch?v=Ka956VzAMr4"
+  },
+  {
+    "id": "ch27",
+    "title": "Christmas",
+    "summary": "Draconia goes home for Christmas with one plan: find Flamel in her father's library. But at the manor there are lessons, callers and Father's own ideas, while Harry, left at Hogwarts, wakes to something he never expected: presents.",
+    "version": "1.0",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "thumb": "chapters/ch27/thumb.jpg"
   }
 ]
