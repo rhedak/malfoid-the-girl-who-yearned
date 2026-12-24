@@ -109,6 +109,36 @@
     }).finally(function () { send.disabled = false; });
   });
 
+  // Support CTA between the last panel and the bottom chapter navigation / comments.
+  (function () {
+    if (!document.getElementById("support-cta-style")) {
+      var style = el("style", { id: "support-cta-style" },
+        ".support-cta { max-width: 720px; margin: 8px auto 0; padding: 20px 24px; border: 1px solid var(--rule); border-radius: 8px; text-align: center; box-sizing: border-box; }" +
+        ".support-cta p { margin: 0 0 14px; color: var(--fg); font-size: .95rem; }" +
+        ".support-cta .support-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }" +
+        ".support-cta .support-btn { display: inline-block; padding: 8px 18px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-family: \"Helvetica Neue\", Arial, sans-serif; font-size: 14px; }" +
+        ".support-cta .support-btn:hover, .support-cta .support-btn:focus-visible { background: var(--accent); color: var(--bg); outline: none; box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent); }" +
+        ".support-cta + .chapter-nav { margin-top: 28px; }"
+      );
+      document.head.appendChild(style);
+    }
+    var cta = el("aside", { class: "support-cta", "aria-label": "Support the creator" });
+    var msg = el("p");
+    msg.append(
+      "Thank you for reading ",
+      el("em", {}, "Malfoid: The Girl who Yearned"),
+      ". The webcomic will always stay free for everyone, but if you want to support the creator:"
+    );
+    var links = el("div", { class: "support-links" });
+    links.append(
+      el("a", { class: "support-btn", href: "https://ko-fi.com/rhedak", target: "_blank", rel: "noopener noreferrer" }, "Ko-fi ↗"),
+      el("a", { class: "support-btn", href: "https://www.patreon.com/c/rhedak", target: "_blank", rel: "noopener noreferrer" }, "Patreon ↗")
+    );
+    cta.append(msg, links);
+    var anchor = document.querySelector(".chapter-nav:not(.nav-top)") || root;
+    anchor.parentNode.insertBefore(cta, anchor);
+  })();
+
   root.append(el("h2", {}, "Comments"), likeBox, empty, list, el("h3", {}, "Leave a comment"), form);
 
   request("GET", "/api/chapters/" + chapter + "/likes").then(renderLikes).catch(function () {});
