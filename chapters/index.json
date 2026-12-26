@@ -281,5 +281,14 @@
     "published": "2026-12-24",
     "updated": "2026-12-24",
     "thumb": "chapters/ch27/thumb.jpg"
+  },
+  {
+    "id": "ch28",
+    "title": "The Mirror and the Manor",
+    "summary": "Harry's new cloak takes him where he shouldn't go, and to a mirror that shows him what he has never had. At the Manor, Draconia has lessons, callers and a new broom to think about, and a secret about a Stone that she cannot prove.",
+    "version": "1.0",
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "thumb": "chapters/ch28/thumb.jpg"
   }
 ]
