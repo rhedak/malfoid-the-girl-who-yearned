@@ -46,6 +46,8 @@
   .chapters .btn { display: inline-block; padding: 5px 12px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-size: .85rem; line-height: 1.4; }
   .chapters .btn.read { background: var(--accent); color: var(--bg); }
   .chapters .btn:hover, .chapters .btn:focus-visible { background: var(--accent); color: var(--bg); outline: none; box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent); }
+  .chapters .likes { display: block; margin-top: 4px; color: var(--muted); font-size: .8rem; }
+  .chapters .likes[hidden] { display: none; }
   .opening { max-width: 720px; margin: 0 auto 32px; aspect-ratio: 16 / 9; }
   .opening iframe { width: 100%; height: 100%; border: 0; border-radius: 8px; }
   .chapters span { color: var(--muted); font-size: .95rem; }
@@ -92,6 +94,8 @@
 <script>
   // Lists the chapters in chapters/index.json. Each entry: { "id": "ch00", "title": "...", "summary": "...", "thumb": "chapters/ch00/thumb.jpg", "comic": "https://www.youtube.com/watch?v=...", "anime": "https://www.youtube.com/watch?v=..." }.
   // "comic" and "anime" are optional: a chapter with a comic video gets a "Comic Video" button, one with an anime edition gets an "Anime" button, both next to "Read now".
+  // Like counts come from the same comments API as the chapter pages. A card shows its count only when it is above zero.
+  const LIKES_API = "https://malfoid-comments.rhedak.workers.dev";
   fetch("chapters/index.json")
     .then(r => r.ok ? r.json() : [])
     .then(list => {
@@ -126,6 +130,18 @@
         text.className = "text";
         text.append(strong, span);
         card.append(text);
+        const likes = document.createElement("small");
+        likes.className = "likes";
+        likes.hidden = true;
+        text.append(likes);
+        fetch(LIKES_API + "/api/chapters/" + encodeURIComponent(ch.id) + "/likes")
+          .then(r => r.ok ? r.json() : null)
+          .then(d => {
+            if (!d || !(d.count > 0)) return;
+            likes.textContent = "♥ " + d.count + (d.count === 1 ? " like" : " likes");
+            likes.hidden = false;
+          })
+          .catch(() => {});
         if (ch.version && ch.published) {
           // Release line: version, first publication and last update (ISO dates from chapters/index.json).
           const fmt = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
