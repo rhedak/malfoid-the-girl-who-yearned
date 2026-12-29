@@ -305,5 +305,14 @@
     "published": "2026-12-28",
     "updated": "2026-12-28",
     "thumb": "chapters/ch29/thumb.jpg"
+  },
+  {
+    "id": "ch30",
+    "title": "One Hint",
+    "summary": "Back at Hogwarts, Harry knows he has read the name Flamel somewhere, and the three search the library shelf by shelf. Draconia knows exactly where he saw it. Watching them look in the wrong places is more than she can bear, but a Malfoy can't just tell him.",
+    "version": "1.0",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "thumb": "chapters/ch30/thumb.jpg"
   }
 ]
