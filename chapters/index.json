@@ -95,7 +95,8 @@
     "published": "2026-11-20",
     "updated": "2026-11-20",
     "thumb": "chapters/ch08/thumb.jpg",
-    "comic": "https://www.youtube.com/watch?v=A32dtjNPc6U"
+    "comic": "https://www.youtube.com/watch?v=A32dtjNPc6U",
+    "anime": "https://www.youtube.com/watch?v=tTHHpgO-nsM"
   },
   {
     "id": "ch09",
@@ -304,7 +305,8 @@
     "version": "1.0",
     "published": "2026-12-28",
     "updated": "2026-12-28",
-    "thumb": "chapters/ch29/thumb.jpg"
+    "thumb": "chapters/ch29/thumb.jpg",
+    "comic": "https://www.youtube.com/watch?v=Kl92S_tN2LI"
   },
   {
     "id": "ch30",
