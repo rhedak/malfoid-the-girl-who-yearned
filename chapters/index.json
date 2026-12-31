@@ -316,5 +316,14 @@
     "published": "2026-12-30",
     "updated": "2026-12-30",
     "thumb": "chapters/ch30/thumb.jpg"
+  },
+  {
+    "id": "ch31",
+    "title": "Hocus-Pocus",
+    "summary": "Harry and his friends have given up on the library, and Draconia's hint is going to waste. When she announces she is off to watch Gryffindor play, even Pansy wants to come, though it isn't the Quidditch Pansy means to watch.",
+    "version": "1.0",
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "thumb": "chapters/ch31/thumb.jpg"
   }
 ]
