@@ -106,7 +106,8 @@
     "published": "2026-11-22",
     "updated": "2026-12-31",
     "thumb": "chapters/ch09/thumb.jpg",
-    "comic": "https://www.youtube.com/watch?v=2M_k-ypg7mU"
+    "comic": "https://www.youtube.com/watch?v=2M_k-ypg7mU",
+    "anime": "https://www.youtube.com/watch?v=bBzVnto4heI"
   },
   {
     "id": "ch10",
@@ -315,7 +316,8 @@
     "version": "1.0",
     "published": "2026-12-30",
     "updated": "2026-12-30",
-    "thumb": "chapters/ch30/thumb.jpg"
+    "thumb": "chapters/ch30/thumb.jpg",
+    "comic": "https://www.youtube.com/watch?v=0eVbbOPcsok"
   },
   {
     "id": "ch31",
@@ -324,6 +326,7 @@
     "version": "1.0",
     "published": "2026-12-31",
     "updated": "2026-12-31",
-    "thumb": "chapters/ch31/thumb.jpg"
+    "thumb": "chapters/ch31/thumb.jpg",
+    "comic": "https://www.youtube.com/watch?v=KRTdEps8g2U"
   }
 ]
